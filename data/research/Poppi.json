@@ -1,0 +1,55 @@
+{
+  "brand": "Poppi",
+  "as_of": "2026-08-01",
+  "notes": "Acquired by PepsiCo: announced March 17, 2025 ($1.95B; net $1.65B after ~$300M tax benefits), completed May 19, 2025. Refund policy page drinkpoppi.com/policies/refund-policy fetch truncated both attempts, so the no-returns/email fact is based on search snippet (confidence capped at 0.5). No dedicated drink-poppi Trustpilot profile exists (only unrelated 'Poppy' lookalikes such as getpoppy.ai and poppyandpinefloral.com). Careers now redirect to pepsicojobs.com (post-acquisition reorg). Storefront is Shopify.",
+  "signals": [
+    {
+      "category": "trigger_event",
+      "signal_type": "pe_acquisition_reorg",
+      "title": "Acquired by PepsiCo for $1.95B (net $1.65B); completed May 19, 2025",
+      "detail": "PepsiCo press release (March 17, 2025): 'PepsiCo to Acquire poppi' for $1.95B (net $1.65B after $300M tax benefits), with CFO Ram Krishnan quoted. Deal completed May 19, 2025. Post-acquisition, poppi's CX/returns decisions sit under PepsiCo's org (careers redirect to pepsicojobs.com) - a classic trigger for platform consolidation and process reorg.",
+      "source_url": "https://www.pepsico.com/newsroom/press-releases/2025/pepsico-to-acquire-poppi",
+      "source_name": "PepsiCo press release",
+      "source_kind": "press",
+      "occurred_at": "2025-03-17",
+      "confidence": 0.9,
+      "evidence": [
+        "'PepsiCo to Acquire poppi' press release, March 17, 2025",
+        "$1.95B price; net $1.65B after $300M tax benefits",
+        "Acquisition completed May 19, 2025",
+        "Careers redirected to pepsicojobs.com"
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "no_returns_solution",
+      "title": "No returns accepted; email-based support (Info@motherbeverage.com)",
+      "detail": "Refund policy (page fetch truncated; from search snippet): poppi does not accept returns and order issues are handled by email to Info@motherbeverage.com. Shopify storefront with no third-party returns portal detected.",
+      "source_url": "https://drinkpoppi.com/policies/refund-policy",
+      "source_name": "Poppi refund policy",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "No returns accepted (search snippet)",
+        "Email Info@motherbeverage.com (search snippet)",
+        "No returns portal detected"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "PepsiCo distribution network accelerates retail expansion",
+      "detail": "Post-acquisition (completed May 19, 2025), poppi gains PepsiCo's retail and distribution reach on top of its viral, health-positioned prebiotic soda audience. Channel expansion into PepsiCo's footprint increases order and returns volume across channels.",
+      "source_url": "https://www.pepsico.com/newsroom/press-releases/2025/pepsico-to-acquire-poppi",
+      "source_name": "PepsiCo press release",
+      "source_kind": "press",
+      "occurred_at": "2025-05-19",
+      "confidence": 0.6,
+      "evidence": [
+        "Acquisition completed May 19, 2025",
+        "Access to PepsiCo retail and distribution network"
+      ]
+    }
+  ]
+}

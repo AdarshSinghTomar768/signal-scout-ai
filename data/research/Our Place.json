@@ -1,0 +1,84 @@
+{
+  "brand": "Our Place",
+  "as_of": "2026-08-01",
+  "notes": "Returns portal confirmed as Loop Returns via fromourplace.loopreturns.com / fromourplaceca.loopreturns.com / fromourplaceuk.loopreturns.com; returns.fromourplaces.com itself would not load directly (transport error). Trustpilot/BBB complaint content pulled from search snippets (direct fetches blocked). Main US storefront fromourplace.com is Shopify; an alternate WordPress storefront exists at fromourplaces.com, so the exact storefront stack is ambiguous.",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Returns & exchanges run on Loop Returns (US, CA, UK, AU portals)",
+      "detail": "Our Place's returns page links to returns.fromourplaces.com, which resolves to Loop Returns portals: fromourplace.loopreturns.com (US), fromourplaceca.loopreturns.com (Canada), fromourplaceuk.loopreturns.com (UK), plus a portal on fromourplace.au. The policy offers 100-day returns/exchanges on the US/Canada sites. Loop is a direct competitor to ClickPost's returns platform.",
+      "source_url": "https://fromourplace.loopreturns.com/",
+      "source_name": "Loop Returns portal (Our Place)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "you may do so within 100 days of your order being shipped (returns page)",
+        "fromourplaceca.loopreturns.com",
+        "fromourplaceuk.loopreturns.com"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "BBB complaints: partial refunds, delayed refunds and unresponsive support",
+      "detail": "BBB page for Our Place shows complaints including a $2,288.01 CAD order (OPCA332579) where only $971.54 was refunded after the return was marked delivered per Canada Post tracking, and a Wonder Oven refund promised in Aug 2024 that never arrived ('I have neither a working oven nor the money I paid'). Trustpilot reviews likewise describe 'Still no contact from customer service'. Signals refund-resolution friction at scale.",
+      "source_url": "https://www.bbb.org/us/ca/culver-city/profile/online-shopping/our-place-1216-1296769/complaints",
+      "source_name": "Better Business Bureau",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "only $971.54 CAD was refunded, while the remaining amount has not been reimbursed",
+        "I have neither a working oven nor the money I paid",
+        "Still no contact from customer service (Trustpilot, 2026)"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "operations_role",
+      "title": "Operations & supply chain hiring: inventory planning leader, senior product engineer",
+      "detail": "Our Place posts roles via Lever (jobs.lever.co/our-place) and LinkedIn: an inventory planning leader for omni-channel demand forecasting and inventory health (Aug 2025), a Senior Product Engineer on the Product & Supply Chain team (Oct 2025), and a Product Development Manager (May 2026) that partners with Customer Experience and Operations teams. No dedicated returns/logistics role was open on the Lever board at time of research.",
+      "source_url": "https://jobs.lever.co/our-place",
+      "source_name": "Careers page (Lever ATS)",
+      "source_kind": "job_board",
+      "occurred_at": "2025-08-01",
+      "confidence": 0.7,
+      "evidence": [
+        "inventory planning leader to join our Operations team (LinkedIn, Aug 2025)",
+        "Senior Product Engineer on our Product & Supply Chain team (LinkedIn, Oct 2025)"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "International expansion: France site (Sept 2025), Selfridges UK, David Jones Australia",
+      "detail": "Our Place launched its French ecommerce site fromourplace.fr on Sept 2, 2025, opened a UK shop-in-shop at Selfridges London (July 2025), and began selling at David Jones in Australia (July 2026). Co-founder & co-CEO Shiza Shahid told PA/Express & Star that sales spiked 92% YoY in Q1 2025 with 1M+ active customers. Multi-market DTC + retail growth raises cross-border returns/exchange complexity.",
+      "source_url": "https://www.expressandstar.com/uk-news/2025/07/06/our-place-founder-warns-supermarket-dupes-will-cause-businesses-to-fail/",
+      "source_name": "Express & Star (PA)",
+      "source_kind": "press",
+      "occurred_at": "2025-09-02",
+      "confidence": 0.8,
+      "evidence": [
+        "Sales across the brand spiked by 92% over the first quarter of 2025",
+        "commercialisation française a débuté sur le site fromourplace.fr le 2 septembre 2025 (Offrir International)"
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "stack_fit",
+      "title": "Shopify storefronts across country domains, paired with Loop Returns",
+      "detail": "Our Place's main US store runs on Shopify (fromourplace.com/pages/* URLs; cdn.shopify.com assets on fromourplace.ca), with country sites for CA, UK, AU and a new FR site. An alternate WordPress-based storefront at fromourplaces.com also serves the returns policy. Shopify + Loop is a strong fit profile for a returns-platform replacement or upgrade.",
+      "source_url": "https://fromourplace.com/pages/returns",
+      "source_name": "fromourplace.com (Shopify storefront)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "cdn.shopify.com/s/files/1/0535/4163/4222/files/Shipping.svg (fromourplace.ca)",
+        "/pages/returns on fromourplace.com"
+      ]
+    }
+  ]
+}

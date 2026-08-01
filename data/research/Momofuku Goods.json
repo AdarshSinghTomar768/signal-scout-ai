@@ -1,0 +1,99 @@
+{
+  "brand": "Momofuku Goods",
+  "as_of": "2026-08-01",
+  "notes": "Shopify storefront (shop.momofuku.com); no third-party returns tool applies - the brand accepts NO returns on food for safety reasons and handles damaged/defective orders manually, so returns-vendor detection is not applicable (no_returns_solution). Careers run on Paycom ATS (paycomonline.net). /pages/returns returned 404; policy was read from /pages/faq and /policies/refund-policy. Trustpilot has no page; complaint snippets pulled from PissedConsumer search results. Paddy Spence became CEO of the Goods business in Feb 2025 (leadership change, not a CX exec hire).",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "no_returns_solution",
+      "title": "No returns accepted (food-safety policy); manual Customer Experience contact only",
+      "detail": "Momofuku Goods' FAQ states 'We do not accept returns on any of our products' for safety reasons; damaged/defective orders are handled manually via a contact form to the Customer Experience team. No Loop/AfterShip/Redo or any third-party returns portal was detected on shop.momofuku.com. A greenfield opportunity for a returns/claims workflow product (damage claims, replacement tracking, photos).",
+      "source_url": "https://shop.momofuku.com/pages/faq",
+      "source_name": "Momofuku Goods FAQ",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.8,
+      "evidence": [
+        "We do not accept returns on any of our products",
+        "please contact our Customer Experience team HERE with your order number"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "returns_logistics_ops_role",
+      "title": "Customer Logistics Manager open: 3PL, OTIF, EDI, $90-115k + bonus + equity",
+      "detail": "Momofuku Goods is hiring a remote Customer Logistics Manager to oversee fulfillment, 3PL relationships and transportation performance across the retail channel - managing OTIF/fill-rate KPIs, EDI/ASN data, root-causing late shipments, shortages and damages, and keeping order/shipment data in NetSuite. Posted July 22, 2026. Direct logistics/returns-adjacent ops coverage signal.",
+      "source_url": "https://jobneticx.mydiscussion.net/job/customer-logistics-manager-8",
+      "source_name": "Job board posting (Momofuku Goods)",
+      "source_kind": "job_board",
+      "occurred_at": "2026-07-22",
+      "confidence": 0.7,
+      "evidence": [
+        "$90,000 - $115,000 annually + bonus + company stock options",
+        "Track and report outbound KPIs including OTIF, fill rate, and carrier performance",
+        "Maintain accurate order and shipment data in NetSuite"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "operations_role",
+      "title": "eCommerce scale-up hiring: Director of eCommerce, Manager Amazon & Marketplaces (Mar 2026)",
+      "detail": "In March 2026 Momofuku posted fully remote roles for a Director of eCommerce, a Manager of Amazon & Marketplaces, and a Category & Shopper Development Manager, followed by a Sales Planner (July 2026) and a Procurement Manager (July 14, 2026). The team is small (20-30 employees per LinkedIn) and scaling quickly, with growth-stage hiring across ecommerce and retail ops.",
+      "source_url": "https://www.linkedin.com/posts/momofuku-goods_job-opportunities-activity-7444491938537590784-32hL",
+      "source_name": "Momofuku Goods LinkedIn",
+      "source_kind": "web",
+      "occurred_at": "2026-03-30",
+      "confidence": 0.7,
+      "evidence": [
+        "Three roles just opened up, all fully remote: 1) Manager, Amazon & Marketplaces 2) Director of eCommerce 3) Category & Shopper Development Manager",
+        "We're hiring a Procurement Manager to join the Momofuku Goods team (July 14, 2026)"
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "stack_fit",
+      "title": "Stack: Shopify storefront + NetSuite order/shipment data + Paycom ATS",
+      "detail": "shop.momofuku.com is a Shopify store (Shop Pay checkout, /products and /collections URLs). The Customer Logistics Manager posting references NetSuite for order and shipment data plus 3PL portals, and careers run on Paycom ATS (paycomonline.net). A Shopify + NetSuite split is a classic candidate profile for a returns/order-claims layer.",
+      "source_url": "https://shop.momofuku.com/pages/careers",
+      "source_name": "Momofuku Goods careers page",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "Apply Now (paycomonline.net)",
+        "Maintain accurate order and shipment data in NetSuite and 3PL portals"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "Retail now majority of business: ~11,000 stores; noodle relaunch + Albertsons expansion (2025-2026)",
+      "detail": "Momofuku Goods products are in roughly 11,000 retail locations (Whole Foods, Target, Kroger, Costco, Wegmans, Publix, Sprouts); 2024 was the first year retail out-sold DTC, and revenue reached ~$67M in 2024 (Inc). The relaunched noodle line (20% more sauce, new Sesame Miso flavor) rolled out to grocery nationwide with an Albertsons expansion in March 2026. Rising retail volume plus stricter retail OTIF requirements make order-accuracy and claims tooling more relevant.",
+      "source_url": "https://www.inc.com/ali-francis/how-momofuku-goods-became-a-67-million-powerhouse-and-defied-its-doubters/91220122",
+      "source_name": "Inc.",
+      "source_kind": "press",
+      "occurred_at": "2026-03-23",
+      "confidence": 0.7,
+      "evidence": [
+        "products sold in roughly 11,000 stores",
+        "2024 was the first year where retail became the majority of our business",
+        "climbed past $67 million in 2024"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "funding_round",
+      "title": "~$30M investment filed (2025) on top of $27.5M from Siddhi Capital/ACG (2023)",
+      "detail": "Nosh reported in June 2025 that Momofuku Goods filed a share offering for nearly $30M, building on the $27.5M round led by Siddhi Capital and Alliance Consumer Growth in 2023. Veteran CPG exec Padraic 'Paddy' Spence became CEO of the Goods business in Feb 2025. Fresh capital plus a new CEO suggests budget for operations/returns tooling.",
+      "source_url": "https://www.nosh.com/news/2025/momofuku-cooks-up-nearly-30m-investment/",
+      "source_name": "Nosh",
+      "source_kind": "press",
+      "occurred_at": "2025-06-25",
+      "confidence": 0.6,
+      "evidence": [
+        "nearly $30M investment",
+        "brought in veteran CPG executive Padraic 'Paddy' Spence, 58, as CEO of the Goods business"
+      ]
+    }
+  ]
+}

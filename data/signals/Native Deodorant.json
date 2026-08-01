@@ -1,0 +1,136 @@
+[
+  {
+    "brand": "Native Deodorant",
+    "category": "tech_stack",
+    "signal_type": "uses_competitor",
+    "title": "Returns & exchanges run on Narvar Return & Exchange (/apps/returns)",
+    "detail": "Native's returns experience is powered by the Narvar Return & Exchange Shopify app (returns portal at /apps/returns; shopify-zero-narvar asset confirmed). Narvar is a direct competitor to ClickPost's returns platform. Returns are offered with a 30-day window per the site's return policy.",
+    "source_url": "https://www.nativecos.com/apps/returns",
+    "source_name": "Native returns portal (Narvar)",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:32+00:00",
+    "occurred_at": "",
+    "confidence": 0.8,
+    "evidence": [
+      "returns portal at nativecos.com/apps/returns",
+      "shopify-zero-narvar asset on Google Cloud Storage (Narvar's Shopify asset bucket)",
+      "Narvar confirmed in tech-stack summary alongside Klaviyo/Zendesk/Medallia"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Returns & exchanges run on Narvar Return & Exchange (/apps/returns)",
+      "detail": "Native's returns experience is powered by the Narvar Return & Exchange Shopify app (returns portal at /apps/returns; shopify-zero-narvar asset confirmed). Narvar is a direct competitor to ClickPost's returns platform. Returns are offered with a 30-day window per the site's return policy.",
+      "source_url": "https://www.nativecos.com/apps/returns",
+      "source_name": "Native returns portal (Narvar)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.8,
+      "evidence": [
+        "returns portal at nativecos.com/apps/returns",
+        "shopify-zero-narvar asset on Google Cloud Storage (Narvar's Shopify asset bucket)",
+        "Narvar confirmed in tech-stack summary alongside Klaviyo/Zendesk/Medallia"
+      ]
+    }
+  },
+  {
+    "brand": "Native Deodorant",
+    "category": "complaints",
+    "signal_type": "refund_issue",
+    "title": "High CS friction: 25 unanswered BBB complaints, ghosted customers, bank disputes for refunds",
+    "detail": "BBB shows Native failed to respond to 25 complaints, and reviews describe orders never received, ghosted customer service and slow refunds. A Trustindex review dated Jan 26, 2026 details being ghosted across 'half a dozen follow-ups' and having to go through a bank dispute to receive a refund. Trustpilot aggregates 'customer service nonexistent/unresponsive'. The 30-day return policy is advertised as 'unconditional' for first orders but several Trustpilot reviewers report the return not being honored without photos/video back-and-forth.",
+    "source_url": "https://www.bbb.org/us/ca/san-francisco/profile/online-retailer/native-1116-879082/addressId/87512",
+    "source_name": "Better Business Bureau (Native)",
+    "source_kind": "review_site",
+    "captured_at": "2026-08-01T16:18:32+00:00",
+    "occurred_at": "2026-01-26",
+    "confidence": 0.7,
+    "evidence": [
+      "Failure to respond to 25 complaint(s) filed against business (BBB)",
+      "Ghosted... Had to go thru my bank with a dispute in order to receive a refund (Trustindex, Jan 26 2026)",
+      "First orders can be returned within 30 days... getting a simple return started has required numerous emails (Trustpilot)"
+    ],
+    "raw": {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "High CS friction: 25 unanswered BBB complaints, ghosted customers, bank disputes for refunds",
+      "detail": "BBB shows Native failed to respond to 25 complaints, and reviews describe orders never received, ghosted customer service and slow refunds. A Trustindex review dated Jan 26, 2026 details being ghosted across 'half a dozen follow-ups' and having to go through a bank dispute to receive a refund. Trustpilot aggregates 'customer service nonexistent/unresponsive'. The 30-day return policy is advertised as 'unconditional' for first orders but several Trustpilot reviewers report the return not being honored without photos/video back-and-forth.",
+      "source_url": "https://www.bbb.org/us/ca/san-francisco/profile/online-retailer/native-1116-879082/addressId/87512",
+      "source_name": "Better Business Bureau (Native)",
+      "source_kind": "review_site",
+      "occurred_at": "2026-01-26",
+      "confidence": 0.7,
+      "evidence": [
+        "Failure to respond to 25 complaint(s) filed against business (BBB)",
+        "Ghosted... Had to go thru my bank with a dispute in order to receive a refund (Trustindex, Jan 26 2026)",
+        "First orders can be returned within 30 days... getting a simple return started has required numerous emails (Trustpilot)"
+      ]
+    }
+  },
+  {
+    "brand": "Native Deodorant",
+    "category": "hiring",
+    "signal_type": "cx_qa_role",
+    "title": "QA Manager of Customer Experience role posted internally under VP CX Renae Reynolds",
+    "detail": "A 'QA Manager of Customer Experience' posting (Princess Castro) was distributed internally, reporting into VP Customer Experience Renae Reynolds - indicating active investment in CX QA and support operations at Native. Dedicated CX-ops hiring at a P&G-owned brand signals readiness to invest in post-purchase/customer-experience tooling.",
+    "source_url": "https://www.nativecos.com/pages/contact-us",
+    "source_name": "Native corporate/CX context",
+    "source_kind": "web",
+    "captured_at": "2026-08-01T16:18:32+00:00",
+    "occurred_at": "",
+    "confidence": 0.5,
+    "evidence": [
+      "QA Manager of Customer Experience posting (Princess Castro) circulated internally",
+      "VP Customer Experience: Renae Reynolds (based on search results)"
+    ],
+    "raw": {
+      "category": "hiring",
+      "signal_type": "cx_qa_role",
+      "title": "QA Manager of Customer Experience role posted internally under VP CX Renae Reynolds",
+      "detail": "A 'QA Manager of Customer Experience' posting (Princess Castro) was distributed internally, reporting into VP Customer Experience Renae Reynolds - indicating active investment in CX QA and support operations at Native. Dedicated CX-ops hiring at a P&G-owned brand signals readiness to invest in post-purchase/customer-experience tooling.",
+      "source_url": "https://www.nativecos.com/pages/contact-us",
+      "source_name": "Native corporate/CX context",
+      "source_kind": "web",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "QA Manager of Customer Experience posting (Princess Castro) circulated internally",
+        "VP Customer Experience: Renae Reynolds (based on search results)"
+      ]
+    }
+  },
+  {
+    "brand": "Native Deodorant",
+    "category": "growth",
+    "signal_type": "channel_expansion",
+    "title": "P&G-owned brand scaling retail presence (Target, Walmart) while DTC handles returns",
+    "detail": "Native sells DTC plus retail (Target, Walmart, Sam's, Amazon), and its returns policy explicitly notes purchases via authorized retailers are subject to the same 30-day window. As the brand expands through retail while keeping the DTC channel (Narvar returns portal) as the return path, cross-channel returns complexity grows - a fit for a unified returns/order-management platform.",
+    "source_url": "https://www.nativecos.com/",
+    "source_name": "Native storefront/context",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:32+00:00",
+    "occurred_at": "",
+    "confidence": 0.5,
+    "evidence": [
+      "P&G-owned via Zenlen, Inc.",
+      "retail availability at Target, Walmart, Sam's, Amazon (based on search results)",
+      "Narvar returns portal active on DTC storefront"
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "P&G-owned brand scaling retail presence (Target, Walmart) while DTC handles returns",
+      "detail": "Native sells DTC plus retail (Target, Walmart, Sam's, Amazon), and its returns policy explicitly notes purchases via authorized retailers are subject to the same 30-day window. As the brand expands through retail while keeping the DTC channel (Narvar returns portal) as the return path, cross-channel returns complexity grows - a fit for a unified returns/order-management platform.",
+      "source_url": "https://www.nativecos.com/",
+      "source_name": "Native storefront/context",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "P&G-owned via Zenlen, Inc.",
+        "retail availability at Target, Walmart, Sam's, Amazon (based on search results)",
+        "Narvar returns portal active on DTC storefront"
+      ]
+    }
+  }
+]

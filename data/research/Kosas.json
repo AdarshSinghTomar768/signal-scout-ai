@@ -1,0 +1,55 @@
+{
+  "brand": "Kosas",
+  "as_of": "2026-08-01",
+  "notes": "Returns portal confirmed as Loop Returns at returns.kosas.com (Loop 'BUMPSUIT Returns' template; page requires JS to load). Policy details via Thrifle (checked 2026-07-24): 30-day window, free returns, no restocking fee, full-size kosas.com orders only, samples final sale; Sephora/Ulta purchases must be processed by the respective retailer. Trustpilot reachable (not blocked).",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Returns & exchanges run on Loop Returns (returns.kosas.com)",
+      "detail": "Kosas' returns page resolves to a Loop Returns portal at returns.kosas.com, rendered with Loop's 'BUMPSUIT Returns' template and requiring JavaScript to load. Loop/Redo is a direct competitor to ClickPost's returns platform, making this a vendor-detection (upsell/replacement) signal.",
+      "source_url": "https://returns.kosas.com/",
+      "source_name": "Loop Returns portal (Kosas)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.8,
+      "evidence": [
+        "returns.kosas.com resolves to a Loop Returns portal",
+        "'BUMPSUIT Returns' Loop template detected",
+        "Portal requires JavaScript to load"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "return_friction",
+      "title": "30-day window, full-size kosas.com only, samples final sale, retailer-policy channel split",
+      "detail": "Per Thrifle (checked 2026-07-24): returns are free with no restocking fee, but only full-size products purchased on kosas.com are returnable, samples are final sale, and Sephora/Ulta purchases must be handled via the respective retailer's own policy - fragmenting the post-purchase experience across channels.",
+      "source_url": "https://thrifle.com/return-policy/kosas",
+      "source_name": "Thrifle",
+      "source_kind": "web",
+      "occurred_at": "2026-07-24",
+      "confidence": 0.7,
+      "evidence": [
+        "30-day return window",
+        "Free returns, no restocking fee",
+        "Samples final sale",
+        "Sephora/Ulta purchases processed via the retailer"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "Sephora/Ulta retail presence adds multi-channel returns complexity",
+      "detail": "Kosas sells through Sephora and Ulta alongside DTC, and its returns policy explicitly routes retailer-channel purchases away from the brand portal (kosas.com only). A growing multi-channel footprint increases cross-channel return-handling and routing needs.",
+      "source_url": "https://thrifle.com/return-policy/kosas",
+      "source_name": "Thrifle",
+      "source_kind": "web",
+      "occurred_at": "2026-07-24",
+      "confidence": 0.6,
+      "evidence": [
+        "Sephora/Ulta purchases must be returned via the retailer",
+        "Brand returns portal restricted to kosas.com orders"
+      ]
+    }
+  ]
+}

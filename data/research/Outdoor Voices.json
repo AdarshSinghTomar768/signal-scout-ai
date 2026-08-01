@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-08-01",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Outdoor Voices runs returns on Loop; $7 return fee; Gorgias help center",
+      "detail": "Outdoor Voices' returns portal (returns.outdoorvoices.com) runs on Loop Returns - its noscript tag literally reads \"Loop returns doesn't work properly without JavaScript.\" Policy: $7 return shipping fee deducted from refunds (exchanges and store-credit returns free), refunds in 7-14 days, Canada returns $25 with no exchanges. Help center is hosted on Gorgias (outdoorvoices-kus0hajzwxl.gorgias.help).",
+      "source_url": "https://returns.outdoorvoices.com/",
+      "source_name": "Outdoor Voices Returns Portal (Loop Returns)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "Noscript tag on returns.outdoorvoices.com: \"Loop returns doesn't work properly without JavaScript\"",
+        "Gorgias help center: \"we charge a $7 return shipping fee that will be deducted from your return when processed. Even exchanges and returns for store credit are free!\"",
+        "Return window 30 days; \"give your refund/exchange 7-14 days to get back to you\""
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "Trustpilot: refund delays and a lost return requiring a card dispute",
+      "detail": "Trustpilot reviews: \"I returned the item on December 17... On January 9th I realized I never received a refund from them. I contacted them and it was then that they issued the refund... They said it was because of the holiday return rush but... I didn't really buy their excuse.\" Another: \"I gave up and returned $100 worth of items. Now they've lost the return. Had to go to my credit card and start a claim.\" A third paid $128 and got $78 back on an ill-fitting return.",
+      "source_url": "https://www.trustpilot.com/review/outdoorvoices.com",
+      "source_name": "Trustpilot (Outdoor Voices)",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "\"Beware of refund delays\" - refund only issued after customer contact, one month after the return was sent",
+        "\"Now they've lost the return. Had to go to my credit card and start a claim.\"",
+        "\"Paid $128 for pants that I had to return and only got $78 returned when they didn't fit.\""
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "support_friction",
+      "title": "BBB reviews: emails unanswered, \"customer service... non-existent\"",
+      "detail": "BBB reviews: \"I placed an order with them and only one item arrived I have reached out by email a dozen times with no response... Basically stole from me. NO customer service.\" Another: \"The absolute worst customer service, because it's non-existent. They charged me too much for my order and after three emails asking them to change it, they haven't reached out once.\"",
+      "source_url": "https://www.bbb.org/us/tx/austin/profile/online-retailer/outdoor-voices-inc-0825-1000191583/addressId/352843",
+      "source_name": "BBB (Outdoor Voices Inc.)",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "\"I have reached out by email a dozen times with no response\"",
+        "\"The absolute worst customer service, because it's non-existent... after three emails... they haven't reached out once.\""
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "return_friction",
+      "title": "Return-fee policy friction: $7 fee, no direct exchanges, $25 Canadian fee",
+      "detail": "Policy friction for refunds: a $7 return shipping fee is deducted from all refunds (only exchanges or store-credit returns are free), Canadian returns cost $25 and are not eligible for exchanges, and there are no direct exchanges - customers must Return & Rebuy. 30-day window; final-sale items excluded.",
+      "source_url": "https://outdoorvoices-kus0hajzwxl.gorgias.help/en-US",
+      "source_name": "Outdoor Voices Help Center (Gorgias)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "\"we charge a $7 return shipping fee that will be deducted from your return when processed\"",
+        "\"Canadian returns incur a $25 fee and are not eligible for exchanges\" (returnspolicy.info corroboration)",
+        "No direct exchange flow in returns portal (Return & Rebuy model)"
+      ]
+    }
+  ],
+  "brand": "Outdoor Voices"
+}

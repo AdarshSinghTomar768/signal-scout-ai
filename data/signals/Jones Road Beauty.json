@@ -1,0 +1,130 @@
+[
+  {
+    "brand": "Jones Road Beauty",
+    "category": "tech_stack",
+    "signal_type": "uses_competitor",
+    "title": "Returns portal powered by Loop Returns (30-day returns, 45-day exchanges)",
+    "detail": "Jones Road Beauty's refund policy directs customers to returns.jonesroadbeauty.com, which runs on Loop Returns (jonesroadbeauty.loopreturns.com). Policy: 30-day returns and 45-day exchanges, one free exchange per item for shade matching, and a \u20ac6.95 restocking fee for EU orders over \u20ac140. Loop is a direct competitor to ClickPost's returns platform.",
+    "source_url": "https://jonesroadbeauty.loopreturns.com/",
+    "source_name": "Loop Returns portal (Jones Road Beauty)",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:38+00:00",
+    "occurred_at": "",
+    "confidence": 0.9,
+    "evidence": [
+      "Returns are accepted within 30 days and exchanges within 45 days of purchase",
+      "To request a return or exchange, go to: https://returns.jonesroadbeauty.com"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Returns portal powered by Loop Returns (30-day returns, 45-day exchanges)",
+      "detail": "Jones Road Beauty's refund policy directs customers to returns.jonesroadbeauty.com, which runs on Loop Returns (jonesroadbeauty.loopreturns.com). Policy: 30-day returns and 45-day exchanges, one free exchange per item for shade matching, and a \u20ac6.95 restocking fee for EU orders over \u20ac140. Loop is a direct competitor to ClickPost's returns platform.",
+      "source_url": "https://jonesroadbeauty.loopreturns.com/",
+      "source_name": "Loop Returns portal (Jones Road Beauty)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "Returns are accepted within 30 days and exchanges within 45 days of purchase",
+        "To request a return or exchange, go to: https://returns.jonesroadbeauty.com"
+      ]
+    }
+  },
+  {
+    "brand": "Jones Road Beauty",
+    "category": "hiring",
+    "signal_type": "cx_support_role",
+    "title": "~37 open roles incl. Retail Customer Experience Associate across US stores; email-based ATS",
+    "detail": "The careers page (jonesroadbeauty.com/pages/careers) lists roughly 37 open positions, including Retail Customer Experience Associate, Supervisor and Store Manager roles in Charleston, Boston, Atlanta, Santa Monica, Palo Alto, San Diego, Georgetown DC, Newport Beach, Mission Viejo, Charlotte and Newport RI. Applications go by email to careers@jonesroadbeauty.com (no third-party ATS detected). Retail CX staffing at this scale points to growing in-store service volume rather than dedicated post-purchase ops roles.",
+    "source_url": "https://www.jonesroadbeauty.com/pages/careers",
+    "source_name": "Careers page",
+    "source_kind": "job_board",
+    "captured_at": "2026-08-01T16:18:38+00:00",
+    "occurred_at": "2026-07-01",
+    "confidence": 0.7,
+    "evidence": [
+      "Open Positions (showing 10, 27 more available)",
+      "Retail Customer Experience Associate (Washington DC, posted July 14, 2026 per LinkedIn)"
+    ],
+    "raw": {
+      "category": "hiring",
+      "signal_type": "cx_support_role",
+      "title": "~37 open roles incl. Retail Customer Experience Associate across US stores; email-based ATS",
+      "detail": "The careers page (jonesroadbeauty.com/pages/careers) lists roughly 37 open positions, including Retail Customer Experience Associate, Supervisor and Store Manager roles in Charleston, Boston, Atlanta, Santa Monica, Palo Alto, San Diego, Georgetown DC, Newport Beach, Mission Viejo, Charlotte and Newport RI. Applications go by email to careers@jonesroadbeauty.com (no third-party ATS detected). Retail CX staffing at this scale points to growing in-store service volume rather than dedicated post-purchase ops roles.",
+      "source_url": "https://www.jonesroadbeauty.com/pages/careers",
+      "source_name": "Careers page",
+      "source_kind": "job_board",
+      "occurred_at": "2026-07-01",
+      "confidence": 0.7,
+      "evidence": [
+        "Open Positions (showing 10, 27 more available)",
+        "Retail Customer Experience Associate (Washington DC, posted July 14, 2026 per LinkedIn)"
+      ]
+    }
+  },
+  {
+    "brand": "Jones Road Beauty",
+    "category": "growth",
+    "signal_type": "channel_expansion",
+    "title": "Rapid retail store expansion across the US (10+ new markets in 2025-2026)",
+    "detail": "Jones Road is scaling brick-and-mortar: LinkedIn posts from Nov 2025 and July 2026 show store leadership, makeup artist and CX hiring in Nashville, Boston, Charleston, San Diego, Georgetown (DC), Charlotte, Newport (RI) and elsewhere, and job trackers list ~43 roles in the last 30 days. Corporate hires (VP Finance, VP Marketing, Director of Social & Creator Programs, E-Commerce & CRO Manager) are based at the Montclair, NJ HQ. A growing store network adds in-store return/exchange processing plus cross-channel returns complexity.",
+    "source_url": "https://www.linkedin.com/posts/jones-road-beauty_jones-road-beauty-is-growing-we-are-hiring-activity-7458512293161721856-QT8u",
+    "source_name": "Jones Road Beauty LinkedIn",
+    "source_kind": "web",
+    "captured_at": "2026-08-01T16:18:38+00:00",
+    "occurred_at": "2026-05-08",
+    "confidence": 0.7,
+    "evidence": [
+      "We're hiring for leadership roles and makeup artists across the country",
+      "Store Manager, San Diego; Retail Customer Experience Associate, Mission Viejo (July 2026)"
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "Rapid retail store expansion across the US (10+ new markets in 2025-2026)",
+      "detail": "Jones Road is scaling brick-and-mortar: LinkedIn posts from Nov 2025 and July 2026 show store leadership, makeup artist and CX hiring in Nashville, Boston, Charleston, San Diego, Georgetown (DC), Charlotte, Newport (RI) and elsewhere, and job trackers list ~43 roles in the last 30 days. Corporate hires (VP Finance, VP Marketing, Director of Social & Creator Programs, E-Commerce & CRO Manager) are based at the Montclair, NJ HQ. A growing store network adds in-store return/exchange processing plus cross-channel returns complexity.",
+      "source_url": "https://www.linkedin.com/posts/jones-road-beauty_jones-road-beauty-is-growing-we-are-hiring-activity-7458512293161721856-QT8u",
+      "source_name": "Jones Road Beauty LinkedIn",
+      "source_kind": "web",
+      "occurred_at": "2026-05-08",
+      "confidence": 0.7,
+      "evidence": [
+        "We're hiring for leadership roles and makeup artists across the country",
+        "Store Manager, San Diego; Retail Customer Experience Associate, Mission Viejo (July 2026)"
+      ]
+    }
+  },
+  {
+    "brand": "Jones Road Beauty",
+    "category": "complaints",
+    "signal_type": "support_friction",
+    "title": "Complaints: automated chat-only support, no phone line, unanswered email",
+    "detail": "On PissedConsumer, customers describe the support bot that 'only answers preset questions and won't check orders without an order number,' a lack of any phone number, and emails going unanswered ('I sent two emails to Jones Road Beauty... they never replied'). These are single-source snippets not verified by opening the pages; confidence capped at 0.5. Trustpilot reviews, by contrast, are largely positive on CX.",
+    "source_url": "https://jones-road-beauty.pissedconsumer.com/review.html",
+    "source_name": "PissedConsumer",
+    "source_kind": "review_site",
+    "captured_at": "2026-08-01T16:18:38+00:00",
+    "occurred_at": "",
+    "confidence": 0.5,
+    "evidence": [
+      "automated customer service bot only answers pre-set questions",
+      "I sent two emails to Jones Road Beauty... they never replied"
+    ],
+    "raw": {
+      "category": "complaints",
+      "signal_type": "support_friction",
+      "title": "Complaints: automated chat-only support, no phone line, unanswered email",
+      "detail": "On PissedConsumer, customers describe the support bot that 'only answers preset questions and won't check orders without an order number,' a lack of any phone number, and emails going unanswered ('I sent two emails to Jones Road Beauty... they never replied'). These are single-source snippets not verified by opening the pages; confidence capped at 0.5. Trustpilot reviews, by contrast, are largely positive on CX.",
+      "source_url": "https://jones-road-beauty.pissedconsumer.com/review.html",
+      "source_name": "PissedConsumer",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "automated customer service bot only answers pre-set questions",
+        "I sent two emails to Jones Road Beauty... they never replied"
+      ]
+    }
+  }
+]

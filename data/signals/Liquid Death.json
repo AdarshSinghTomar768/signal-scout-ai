@@ -1,0 +1,153 @@
+[
+  {
+    "brand": "Liquid Death",
+    "category": "tech_stack",
+    "signal_type": "no_returns_solution",
+    "title": "No returns portal; email-based replacement + manual lost/damaged form",
+    "detail": "liquiddeath.com/pages/returns returns 404 and the brand has no third-party returns portal; order/damage issues are resolved by emailing info@liquiddeath.com or via a manual lost/damaged form (search snippet). For a beverage subscription/DTC seller this is an unstructured post-purchase workflow a returns/claims layer could digitize.",
+    "source_url": "https://liquiddeath.com/pages/returns",
+    "source_name": "Liquid Death returns page",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:28+00:00",
+    "occurred_at": "",
+    "confidence": 0.5,
+    "evidence": [
+      "/pages/returns returns 404",
+      "Contact via info@liquiddeath.com (search snippet)",
+      "Manual lost/damaged form (search snippet)"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "no_returns_solution",
+      "title": "No returns portal; email-based replacement + manual lost/damaged form",
+      "detail": "liquiddeath.com/pages/returns returns 404 and the brand has no third-party returns portal; order/damage issues are resolved by emailing info@liquiddeath.com or via a manual lost/damaged form (search snippet). For a beverage subscription/DTC seller this is an unstructured post-purchase workflow a returns/claims layer could digitize.",
+      "source_url": "https://liquiddeath.com/pages/returns",
+      "source_name": "Liquid Death returns page",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "/pages/returns returns 404",
+        "Contact via info@liquiddeath.com (search snippet)",
+        "Manual lost/damaged form (search snippet)"
+      ]
+    }
+  },
+  {
+    "brand": "Liquid Death",
+    "category": "growth",
+    "signal_type": "scale_inflection",
+    "title": "2024 revenue $333M (+27% YoY); ~$340M projected 2025 with profitability target",
+    "detail": "Sacra profile: $333M revenue in 2024 (+27% YoY), $1.40B valuation, $341.92M total funding; 2025 revenue projected near $340M with EBITDA profitability targeted and gross margins above 40%.",
+    "source_url": "https://sacra.com/c/liquid-death/",
+    "source_name": "Sacra",
+    "source_kind": "web",
+    "captured_at": "2026-08-01T16:18:28+00:00",
+    "occurred_at": "2024",
+    "confidence": 0.6,
+    "evidence": [
+      "$333M revenue 2024 (+27% YoY)",
+      "Valuation $1.40B; $341.92M total funding",
+      "2025 projection ~$340M; EBITDA profitability target",
+      "Gross margins >40% (2025)"
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "scale_inflection",
+      "title": "2024 revenue $333M (+27% YoY); ~$340M projected 2025 with profitability target",
+      "detail": "Sacra profile: $333M revenue in 2024 (+27% YoY), $1.40B valuation, $341.92M total funding; 2025 revenue projected near $340M with EBITDA profitability targeted and gross margins above 40%.",
+      "source_url": "https://sacra.com/c/liquid-death/",
+      "source_name": "Sacra",
+      "source_kind": "web",
+      "occurred_at": "2024",
+      "confidence": 0.6,
+      "evidence": [
+        "$333M revenue 2024 (+27% YoY)",
+        "Valuation $1.40B; $341.92M total funding",
+        "2025 projection ~$340M; EBITDA profitability target",
+        "Gross margins >40% (2025)"
+      ]
+    }
+  },
+  {
+    "brand": "Liquid Death",
+    "category": "growth",
+    "signal_type": "scale_inflection",
+    "title": "Rapid scaling: $45M (2021) -> $110M (2022) -> $263M (2023) -> $333M (2024)",
+    "detail": "Sacra revenue trajectory: $45M (2021) to $110M (2022, +144%) to $263M (2023, +139%) to $333M (2024, +27%). Aggressive scaling of a beverage DTC/subscription business grows post-purchase and order-management volume.",
+    "source_url": "https://sacra.com/c/liquid-death/",
+    "source_name": "Sacra",
+    "source_kind": "web",
+    "captured_at": "2026-08-01T16:18:28+00:00",
+    "occurred_at": "2024",
+    "confidence": 0.6,
+    "evidence": [
+      "$45M (2021) -> $110M (2022) -> $263M (2023) -> $333M (2024)"
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "scale_inflection",
+      "title": "Rapid scaling: $45M (2021) -> $110M (2022) -> $263M (2023) -> $333M (2024)",
+      "detail": "Sacra revenue trajectory: $45M (2021) to $110M (2022, +144%) to $263M (2023, +139%) to $333M (2024, +27%). Aggressive scaling of a beverage DTC/subscription business grows post-purchase and order-management volume.",
+      "source_url": "https://sacra.com/c/liquid-death/",
+      "source_name": "Sacra",
+      "source_kind": "web",
+      "occurred_at": "2024",
+      "confidence": 0.6,
+      "evidence": [
+        "$45M (2021) -> $110M (2022) -> $263M (2023) -> $333M (2024)"
+      ]
+    }
+  },
+  {
+    "brand": "Liquid Death",
+    "category": "trigger_event",
+    "signal_type": "founder_ceo_activity",
+    "title": "Liquid Death appoints Ricky Khetarpaul as CFO to Drive Growth in Beverage Sector - FoodBev Media",
+    "detail": "News headline: \u201cLiquid Death appoints Ricky Khetarpaul as CFO to Drive Growth in Beverage Sector - FoodBev Media\u201d",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlBPdzZFb25EUEdqWV9XU3ZvX1VIeUlUSzFLS1RUbTFHb1RpXy1YN0xQWHNOZEhmRUo1OW5sTHZNd1NZaWt1dkVmd2xwOG9xckpjUjZIM2xaREdwYjVVcGNwVEJmSGdsM05keGN2MHVPR1JiblVnaHFmVV9mcm5oWHF5TnpMazVNQWJOX19lQXNwaHBmTUJrWXZMRVh6cnktLUtHT0dIYVRYMmR3aHc?oc=5",
+    "source_name": "Google News",
+    "source_kind": "news_rss",
+    "captured_at": "2026-08-01T16:18:29+00:00",
+    "occurred_at": "Wed, 15 Oct 2025 07:00:00 GMT",
+    "confidence": 0.4,
+    "evidence": [
+      "Liquid Death appoints Ricky Khetarpaul as CFO to Drive Growth in Beverage Sector - FoodBev Media"
+    ],
+    "raw": {}
+  },
+  {
+    "brand": "Liquid Death",
+    "category": "trigger_event",
+    "signal_type": "founder_ceo_activity",
+    "title": "Liquid Death Appoints PepsiCo and Health-Ade Alum Ricky Khetarpaul as Chief Financial Officer - Business Wire",
+    "detail": "News headline: \u201cLiquid Death Appoints PepsiCo and Health-Ade Alum Ricky Khetarpaul as Chief Financial Officer - Business Wire\u201d",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbDljWHpsdnlKMGIzRlZQbXVSbGVhaFNIdkJoQWxtOHRqZnRNaGRybEhqUTVjd1lLd3RPeGRfbFo3WW9ROGVoVEhXOTFyRk42eFZNTUM2dTh5QTMxbzZSTzRSbWc0X01JN0E0elRRUW1xNjVoaEo0bnpkbE11bzVOd2VLNkl1OUxJaldhVmNxZVJ4c2tBWWYwTXRSNDIxUzRQclJBLXY5elNYUVFNdndCWm1zemlaSkY5cnUwV1NlbEYyQVlTNE9aOUc5SUFwem9NbTFJaTZFQU14bVpvMjMzY1hseTc?oc=5",
+    "source_name": "Google News",
+    "source_kind": "news_rss",
+    "captured_at": "2026-08-01T16:18:29+00:00",
+    "occurred_at": "Tue, 14 Oct 2025 07:00:00 GMT",
+    "confidence": 0.4,
+    "evidence": [
+      "Liquid Death Appoints PepsiCo and Health-Ade Alum Ricky Khetarpaul as Chief Financial Officer - Business Wire"
+    ],
+    "raw": {}
+  },
+  {
+    "brand": "Liquid Death",
+    "category": "growth",
+    "signal_type": "channel_expansion",
+    "title": "Exclusive: $1.4 billion beverage company Liquid Death names new CFO as it gears up for expansion - Fortune",
+    "detail": "News headline: \u201cExclusive: $1.4 billion beverage company Liquid Death names new CFO as it gears up for expansion - Fortune\u201d",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMEc0Vl9QdnBzdk0xTU56cm1Db0pnc0l5QUxlRnpTaXFxdkxVM0ZkazJHNkhmZExoS1NfNWpkbGFPdFh5dU1jbHI0VTFIMGVBVkJzVS1iSFZVazlkS2kyMHlrVVJqd2ZBNkxJTmt5aVFVVUpIdEx2cjBnQmdxSkRmSzFoTW5rMHVtMnNrcld5Z1JjYUhsbmJxWDhLZnpUbTJTeHNsd01n?oc=5",
+    "source_name": "Google News",
+    "source_kind": "news_rss",
+    "captured_at": "2026-08-01T16:18:29+00:00",
+    "occurred_at": "Tue, 14 Oct 2025 07:00:00 GMT",
+    "confidence": 0.4,
+    "evidence": [
+      "Exclusive: $1.4 billion beverage company Liquid Death names new CFO as it gears up for expansion - Fortune"
+    ],
+    "raw": {}
+  }
+]

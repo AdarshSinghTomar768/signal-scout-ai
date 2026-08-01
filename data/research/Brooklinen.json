@@ -1,0 +1,85 @@
+{
+  "as_of": "2026-08-01",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Brooklinen runs returns on Loop; $9.95 return fee, 365-day window",
+      "detail": "Brooklinen processes returns through the Loop Returns portal (returns.brooklinen.com / brooklinen.loopreturns.com). Policy: most products returnable/exchangeable within 365 days, all returns subject to a $9.95 fee deducted from the refund.",
+      "source_url": "https://www.brooklinen.com/pages/returns",
+      "source_name": "Brooklinen Returns & Exchanges policy",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "Return portal runs Loop Returns (returns.brooklinen.com)",
+        "\"Most of our products can be returned or exchanged within 365 days. All returns are subject to a $9.95 return fee deducted from your refund amount.\""
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "Brooklinen launches trade program + Pacific Design Center showroom (July 2026)",
+      "detail": "Brooklinen opened a dedicated to-the-trade showroom at the Pacific Design Center in Los Angeles and launched a formal trade program (brooklinen.com/pages/trade) with exclusive pricing, a dedicated Design Specialist and streamlined reordering. The brand already served 2,000+ trade/hospitality clients in 18 months; its 8 retail stores act as trade touchpoints. Launched its Cool TENCEL bedding collection the same week.",
+      "source_url": "https://www.hometextilestoday.com/retailers/brooklinen-launches-trade-program-showroom-pacific-design-center/",
+      "source_name": "Home Textiles Today",
+      "source_kind": "news_article",
+      "occurred_at": "2026-07-15",
+      "confidence": 0.8,
+      "evidence": [
+        "Header: \"Brooklinen makes a big bid for interiors biz with new trade program\"",
+        "\"trade space on its site at https://www.brooklinen.com/pages/trade, which officially went live today\"",
+        "Quote, Heather Boyle, VP of B4B and Wholesale: \"Our trade program is Brooklinen's commitment to making that happen...\"",
+        "Business of Home: 12-year-old DTC brand \"planning another big shift\" including product-line revamp and hiring an outside retail veteran"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "operations_role",
+      "title": "Brooklinen hiring Director, Business Operations - Product & GTM (Greenhouse ATS)",
+      "detail": "Brooklinen posts roles on Greenhouse (job-boards.greenhouse.io/brooklinen). Open roles include Director, Business Operations - Product & GTM, Production Manager, Manager, Site Experience & Operations (Requisition 8016585), and Store Manager roles. The Site Experience & Operations role spans e-commerce site operations and CX.",
+      "source_url": "https://job-boards.greenhouse.io/brooklinen",
+      "source_name": "Greenhouse (Brooklinen job board)",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "Brooklinen uses Greenhouse ATS (job-boards.greenhouse.io/brooklinen)",
+        "Open roles observed: Director Business Operations - Product & GTM; Manager Site Experience & Operations (job 8016585); Production Manager; retail Store Manager roles"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "BBB complaints: refunds delayed past promised timelines, \"high volume of returns due to a sale\"",
+      "detail": "BBB complaints: a return confirmed delivered May 20, 2026 was not refunded past the stated 7 business days; support gave shifting explanations and finally cited \"delays because the company was processing a high volume of returns due to a sale.\" Another return received 11/28/25 (refund $203.98) went unrefunded with no response. One complaint says it took 20+ emails and a BBB filing for Brooklinen to honor its own 365-day policy.",
+      "source_url": "https://www.bbb.org/us/ny/brooklyn/profile/linens/brooklinen-inc-0121-163344/complaints",
+      "source_name": "BBB (Brooklinen, Inc.)",
+      "source_kind": "review_site",
+      "occurred_at": "2026-05-20",
+      "confidence": 0.6,
+      "evidence": [
+        "\"Most recently, I was told there were delays because the company was processing a high volume of returns due to a sale.\"",
+        "\"I returned an item... they sent me notification it was received on 11/28/25, and I still haven't received a refund (totaling $203.98). I have repeatedly reached out to them but never heard back.\"",
+        "\"it took over 20 emails and the filing of a BBB complaint for Brooklinen to finally acknowledge these terms\""
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "return_friction",
+      "title": "Reviews: surprise restocking/return fees even on Brooklinen's own mistakes",
+      "detail": "Trustpilot/BBB reviews describe being charged ~$10 restocking fees and waiting weeks even when Brooklinen shipped the wrong item: \"Brooklinen sent the wrong set... then they needed four days to process the returned item and I would receive a refund, minus a $10.00 restocking fee... the code expired\" after the return process took three weeks. A BBB review: \"They have a terrible return policy probably because some of their products are terrible.\"",
+      "source_url": "https://www.trustpilot.com/review/www.brooklinen.com",
+      "source_name": "Trustpilot (Brooklinen)",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "\"Brooklinen sent the wrong set... I would receive a refund, minus a $10.00 restocking fee... the discount code expired\"",
+        "BBB: \"They have a terrible return policy probably because some of their products are terrible\"",
+        "Elliott.org consumer-advocacy coverage of a refund refusal to the original payment method"
+      ]
+    }
+  ],
+  "brand": "Brooklinen"
+}

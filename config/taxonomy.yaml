@@ -1,0 +1,172 @@
+taxonomy_version: "1.0"
+title: "ClickPost ICP buying-intent signal taxonomy"
+as_of: "2026-08-01"
+
+# Rationale (full version lives in MEMO.md):
+# ClickPost is a post-purchase / returns platform. The ICP is a CX Head, CS Head,
+# CTO, or Founder at a US D2C brand doing $5-100M GMV. A signal is "buying intent"
+# when it predicts that the person who signs contracts is feeling pain in exactly the
+# area ClickPost solves (returns, exchanges, post-purchase experience) or is in the
+# middle of a change (new exec, new platform decision, scaling pain) that reopens a
+# vendor decision they already made.
+
+# Each signal_type carries a point value. Signals are added per account, confidence-
+# weighted, and the total is capped at 100. Every point a sales leader sees must trace
+# back to a concrete, sourced observation, so the scoring stays explainable.
+
+categories:
+  hiring:
+    label: "Hiring signals"
+    weight: 0.25
+    rationale: "A brand staffing up on returns, logistics, CX-platform, or post-purchase roles is
+                actively building the function that ClickPost's product sits inside. Hiring is one of
+                the most observable, verifiable proxy signals for operational pain."
+    signal_types:
+      returns_logistics_ops_role:
+        points: 28
+        label: "Returns / logistics / fulfillment / CX-platform role open"
+        keywords: [returns, logistics, fulfillment, reverse logistics, cx platform, customer experience platform]
+      cx_leadership_role:
+        points: 20
+        label: "CX / Customer Service leadership role open"
+        keywords: [head of customer, director of customer, vp customer, head of cx, customer experience lead]
+      cx_support_role:
+        points: 14
+        label: "Customer support / service roles scaling"
+        keywords: [customer support, customer service, cx associate, support specialist]
+      cx_qa_role:
+        points: 16
+        label: "CX quality / QA operations role open"
+        rationale: "Building CX QA and support-operations infrastructure from scratch usually
+                    accompanies rising contact/return volume."
+        keywords: [quality manager, qa manager, cx quality, support operations]
+      ecommerce_engineering_role:
+        points: 12
+        label: "E-commerce / platform engineering role open"
+        keywords: [ecommerce engineer, e-commerce engineer, shopify, platform engineer, head of engineering]
+      operations_role:
+        points: 8
+        label: "General operations / growth role open"
+        keywords: [operations manager, supply chain, director of operations, growth]
+
+  complaints:
+    label: "Complaint / experience signals"
+    weight: 0.25
+    rationale: "Publicly voiced friction with returns, shipping, or refunds is the strongest leading
+                indicator that a brand needs a post-purchase platform now, not later. This is the
+                'what the customer feels' layer; it converts into a CX Head's quarterly priorities."
+    signal_types:
+      return_friction:
+        points: 28
+        label: "Reviews/complaints citing return friction or bad returns experience"
+        keywords: [return, exchange, return policy, hard to return]
+      shipping_delay:
+        points: 22
+        label: "Reviews/complaints citing shipping delays"
+        keywords: [shipping, delivery, delay, late, took weeks, never arrived]
+      refund_issue:
+        points: 22
+        label: "Reviews/complaints citing refund problems"
+        keywords: [refund, refunded, charge, billing, never refunded]
+      support_friction:
+        points: 12
+        label: "Reviews/complaints citing unresponsive support"
+        keywords: [support, cs, no response, ignored, unhelpful]
+      product_quality_noise:
+        points: 8
+        label: "Generic negative review noise (low diagnostic value)"
+        keywords: [disappointed, poor quality, bad product]
+
+  tech_stack:
+    label: "Tech-stack signals"
+    weight: 0.20
+    rationale: "The post-purchase stack is decided by the CX Head / CTO. Seeing a competitor in the
+                stack is a displacement opportunity; seeing no returns platform (homegrown/paper) is
+                an even bigger one because it usually means manual, error-prone process. Stack-fit
+                (Shopify/headless/Klaviyo) tells us ClickPost can integrate cleanly."
+    signal_types:
+      switched_off_competitor:
+        points: 30
+        label: "Switched away from / publicly evaluated alternatives (Loop, AfterShip, Redo, Onward)"
+        keywords: [loop, aftership, redo, onward, switched, replacing, we migrated]
+      vendor_migration:
+        points: 26
+        label: "Returns vendor migration in progress (recent switch between platforms)"
+        rationale: "A live or recent migration between returns platforms means the post-purchase
+                    stack is actively being re-decided — the account is 'in-market' right now."
+        keywords: [migration, disabled, moved off, replaced by]
+      no_returns_solution:
+        points: 24
+        label: "No returns platform detected (homegrown portal / manual process)"
+        keywords: [return portal, returns platform, no returns, manual returns]
+      uses_competitor:
+        points: 18
+        label: "Currently uses a competitor returns/post-purchase tool"
+        keywords: [loop, aftership, redo, onward, returnly, happy returns]
+      stack_fit:
+        points: 8
+        label: "Stack is ClickPost-compatible (Shopify, headless, common ESP/logistics tools)"
+        keywords: [shopify, headless, klaviyo, bigcommerce, commercetools]
+
+  trigger_event:
+    label: "Trigger events"
+    weight: 0.15
+    rationale: "New executives re-evaluate vendor stacks in their first 6-12 months. A new CX Head,
+                CTO, or founder-driven operational change is a timing signal: the account is suddenly
+                open to a conversation that previously bounced off an incumbent relationship."
+    signal_types:
+      new_cx_cs_exec:
+        points: 30
+        label: "New CX / Customer Service executive or leadership hire"
+        keywords: [head of customer experience, vp customer, director of cx]
+      new_tech_exec:
+        points: 22
+        label: "New CTO / VP Engineering / platform leadership"
+        keywords: [cto, vp engineering, head of technology]
+      founder_ceo_activity:
+        points: 14
+        label: "Founder/CEO operational activity (reorg, new initiative, public statements)"
+        keywords: [founder, ceo]
+      pe_acquisition_reorg:
+        points: 10
+        label: "M&A / funding-driven reorg or platform consolidation"
+        keywords: [acquisition, series, investment, reorg, restructuring]
+      policy_change:
+        points: 16
+        label: "Returns / warranty policy or claims-infrastructure change"
+        rationale: "Brands changing their return, warranty or claims policy (new fees, new portal,
+                    new 3PL) are mid-flight on exactly the process a post-purchase platform replaces."
+        keywords: [policy, warranty, claims portal, processing fee]
+
+  growth:
+    label: "Growth signals"
+    weight: 0.15
+    rationale: "Growth is a context multiplier, not intent by itself (a brand that raises money but
+                has no returns pain is not a prospect). GMV inflection, new retail channels, market
+                expansion, and new SKUs usually outpace the back office and produce logistics pain.
+                We deliberately weight raw funding low."
+    signal_types:
+      channel_expansion:
+        points: 16
+        label: "New channels / retail stores / market expansion"
+        keywords: [store, retail, wholesale, target, walmart, amazon, expansion, market]
+      scale_inflection:
+        points: 12
+        label: "GMV / order-volume inflection or rapid growth"
+        keywords: [gmv, revenue, growth, record, sold out, million]
+      new_product_line:
+        points: 10
+        label: "New product line / SKU expansion"
+        keywords: [launch, new product, new line, collection]
+      funding_round:
+        points: 6
+        label: "Funding round (context only, low weight)"
+        keywords: [raised, series, funding, investment, valuation]
+      pe_backing:
+        points: 8
+        label: "Private-equity / strategic ownership context"
+        rationale: "PE ownership tends to drive vendor-cost and operational-efficiency reviews across
+                    the stack — context that makes an account more open, not a signal by itself."
+        keywords: [private equity, pe, acquisition by]
+
+max_total: 100

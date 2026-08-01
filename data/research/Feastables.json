@@ -1,0 +1,71 @@
+{
+  "brand": "Feastables",
+  "as_of": "2026-08-01",
+  "notes": "Shopify storefront (feastables.com). Official policy: no returns accepted because products are perishable food; order issues handled manually via support@feastables.com on a Kustomer helpdesk (feastables.kustomer.help). No third-party returns portal detected. Trustpilot profile is unclaimed with mostly product-quality noise. Built In listing confirms an active international supply chain/logistics hire (Chicago).",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "no_returns_solution",
+      "title": "No returns accepted (perishable); manual email support only",
+      "detail": "Feastables' refund policy states no returns are accepted on perishable snack products; order issues are handled manually via support@feastables.com through a Kustomer helpdesk (feastables.kustomer.help). No returns portal and no third-party returns vendor identified - a gap a returns/claims layer could fill for damage/order-issue workflows.",
+      "source_url": "https://feastables.com/pages/faq/refund-policy",
+      "source_name": "Feastables refund policy",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "No returns accepted as the products are perishable food",
+        "Contact support@feastables.com for order issues",
+        "Kustomer helpdesk at feastables.kustomer.help"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "Reddit (r/MrBeast): return flow failed to recognize email; customer 'out $36'",
+      "detail": "A reddit r/MrBeast thread complains that the Feastables return website did not recognize the customer's email, leaving them unable to resolve an order issue and 'out $36'. Illustrates friction when email-only support is the resolution channel.",
+      "source_url": "https://www.reddit.com/r/MrBeast/comments/vc45wm/",
+      "source_name": "Reddit (r/MrBeast)",
+      "source_kind": "reddit",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "'Return website... didn't recognize my email... out $36'"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "product_quality_noise",
+      "title": "Trustpilot 2.5/5, 86 reviews, unclaimed profile; taste complaints dominate",
+      "detail": "Trustpilot profile for feastables.com shows 86 reviews with a TrustScore around 2.5/5 (displayed 2.3), is unclaimed by the company, and negative reviews center on taste/product quality (e.g. 'taste like a subsection of Easter candy') rather than the returns process. No large-scale return-process complaint pattern surfaced.",
+      "source_url": "https://www.trustpilot.com/review/feastables.com",
+      "source_name": "Trustpilot",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "86 reviews; TrustScore 2.5/5 (displayed 2.3)",
+        "Unclaimed profile",
+        "'Taste like a subsection of Easter candy' review"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "operations_role",
+      "title": "International Supply Chain & Logistics Operations Analyst (Chicago, $80-100K)",
+      "detail": "Feastables is hiring an International Supply Chain & Logistics Operations Analyst (Built In, Chicago, senior-level, in-office) to manage international air/ocean freight, NetSuite order-to-cash, EDI resolution, 3PL coordination and export documentation (FDA/USDA, Certificates of Origin). Active logistics hiring indicates international fulfillment scaling.",
+      "source_url": "https://builtin.com/job/international-supply-chain-logistics-operations-analyst/10045063",
+      "source_name": "Built In",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "International air/ocean freight management",
+        "NetSuite order-to-cash",
+        "EDI resolution and 3PL coordination",
+        "Export docs: FDA/USDA, Certificates of Origin",
+        "Salary $80K-$100K"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+[
+  {
+    "brand": "Manscaped",
+    "category": "complaints",
+    "signal_type": "refund_issue",
+    "title": "Recurring complaints: unauthorized Peak Hygiene Plan auto-enrollment and hard-to-cancel subscriptions",
+    "detail": "BBB complaints and PissedConsumer/Trustpilot reviews repeatedly describe being automatically enrolled in the 'Peak Hygiene Plan' subscription without clear consent at checkout, being charged for replenishment orders they say they never placed, and difficulty cancelling (no phone line, emails unanswered, 'cancellation reason' required). BBB shows refunds processed after complaints, and Trustpilot notes the subscription is 'designed to make it as difficult as possible' to cancel. This is a high-volume post-purchase friction point that a returns/order-management platform would directly address.",
+    "source_url": "https://www.bbb.org/us/ca/carlsbad/profile/hygiene-products/manscaped-1126-172020684/complaints",
+    "source_name": "Better Business Bureau (Manscaped)",
+    "source_kind": "review_site",
+    "captured_at": "2026-08-01T16:18:31+00:00",
+    "occurred_at": "2025-06-29",
+    "confidence": 0.8,
+    "evidence": [
+      "On June 29, 2025, Manscaped charged me... I did not order this, nor was I subscribed",
+      "It is hard to change or cancel an order once it's been placed. Multiple emails go unanswered",
+      "No customer service phone number, no live person, no live chat (PissedConsumer)"
+    ],
+    "raw": {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "Recurring complaints: unauthorized Peak Hygiene Plan auto-enrollment and hard-to-cancel subscriptions",
+      "detail": "BBB complaints and PissedConsumer/Trustpilot reviews repeatedly describe being automatically enrolled in the 'Peak Hygiene Plan' subscription without clear consent at checkout, being charged for replenishment orders they say they never placed, and difficulty cancelling (no phone line, emails unanswered, 'cancellation reason' required). BBB shows refunds processed after complaints, and Trustpilot notes the subscription is 'designed to make it as difficult as possible' to cancel. This is a high-volume post-purchase friction point that a returns/order-management platform would directly address.",
+      "source_url": "https://www.bbb.org/us/ca/carlsbad/profile/hygiene-products/manscaped-1126-172020684/complaints",
+      "source_name": "Better Business Bureau (Manscaped)",
+      "source_kind": "review_site",
+      "occurred_at": "2025-06-29",
+      "confidence": 0.8,
+      "evidence": [
+        "On June 29, 2025, Manscaped charged me... I did not order this, nor was I subscribed",
+        "It is hard to change or cancel an order once it's been placed. Multiple emails go unanswered",
+        "No customer service phone number, no live person, no live chat (PissedConsumer)"
+      ]
+    }
+  },
+  {
+    "brand": "Manscaped",
+    "category": "tech_stack",
+    "signal_type": "no_returns_solution",
+    "title": "No automated returns portal - manual email/RMA process only",
+    "detail": "Manscaped's Product Returns & Warranty page (updated Sept 18, 2025) requires customers to visit the Contact Us form, select 'Return' from a drop-down, and provide order details; the company then issues an RMA tracking number manually. Warranty claims go through the same email-based flow. No Loop/AfterShip/Narvar or other returns portal was detected. For a brand of Manscaped's order volume, the absence of any self-service returns tooling is a clear greenfield opportunity.",
+    "source_url": "https://www.manscaped.com/pages/product-offer-warranty-return",
+    "source_name": "Manscaped Product Returns & Warranty",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:31+00:00",
+    "occurred_at": "2025-09-18",
+    "confidence": 0.9,
+    "evidence": [
+      "To initiate your refund request, please visit our Contact Us page, select 'Return' from the drop-down menu",
+      "If your request is timely, complete... we will issue you a Return Material Authorization (RMA) tracking number",
+      "Last Updated: September 18, 2025"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "no_returns_solution",
+      "title": "No automated returns portal - manual email/RMA process only",
+      "detail": "Manscaped's Product Returns & Warranty page (updated Sept 18, 2025) requires customers to visit the Contact Us form, select 'Return' from a drop-down, and provide order details; the company then issues an RMA tracking number manually. Warranty claims go through the same email-based flow. No Loop/AfterShip/Narvar or other returns portal was detected. For a brand of Manscaped's order volume, the absence of any self-service returns tooling is a clear greenfield opportunity.",
+      "source_url": "https://www.manscaped.com/pages/product-offer-warranty-return",
+      "source_name": "Manscaped Product Returns & Warranty",
+      "source_kind": "company_page",
+      "occurred_at": "2025-09-18",
+      "confidence": 0.9,
+      "evidence": [
+        "To initiate your refund request, please visit our Contact Us page, select 'Return' from the drop-down menu",
+        "If your request is timely, complete... we will issue you a Return Material Authorization (RMA) tracking number",
+        "Last Updated: September 18, 2025"
+      ]
+    }
+  },
+  {
+    "brand": "Manscaped",
+    "category": "hiring",
+    "signal_type": "operations_role",
+    "title": "Greenhouse hiring: Senior Systems & Platform Engineer (Enterprise Apps) and Data Solutions Architect",
+    "detail": "Manscaped lists 6 open roles on Greenhouse, closest to post-purchase/returns ops being a Senior Systems & Platform Engineer, Enterprise Apps and a Data Solutions Architect - both enterprise-platform/data roles consistent with modernizing order/support infrastructure. The brand has dedicated operations leadership (VP Operations Leah Reed; Director of 3PL Management Casey Gee) but no dedicated returns/CX ops role was open at time of research.",
+    "source_url": "https://job-boards.greenhouse.io/manscaped",
+    "source_name": "Manscaped careers (Greenhouse ATS)",
+    "source_kind": "job_board",
+    "captured_at": "2026-08-01T16:18:31+00:00",
+    "occurred_at": "",
+    "confidence": 0.7,
+    "evidence": [
+      "Senior Systems & Platform Engineer, Enterprise Apps (open role)",
+      "Data Solutions Architect (open role)",
+      "6 total open roles on Greenhouse"
+    ],
+    "raw": {
+      "category": "hiring",
+      "signal_type": "operations_role",
+      "title": "Greenhouse hiring: Senior Systems & Platform Engineer (Enterprise Apps) and Data Solutions Architect",
+      "detail": "Manscaped lists 6 open roles on Greenhouse, closest to post-purchase/returns ops being a Senior Systems & Platform Engineer, Enterprise Apps and a Data Solutions Architect - both enterprise-platform/data roles consistent with modernizing order/support infrastructure. The brand has dedicated operations leadership (VP Operations Leah Reed; Director of 3PL Management Casey Gee) but no dedicated returns/CX ops role was open at time of research.",
+      "source_url": "https://job-boards.greenhouse.io/manscaped",
+      "source_name": "Manscaped careers (Greenhouse ATS)",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "Senior Systems & Platform Engineer, Enterprise Apps (open role)",
+        "Data Solutions Architect (open role)",
+        "6 total open roles on Greenhouse"
+      ]
+    }
+  },
+  {
+    "brand": "Manscaped",
+    "category": "growth",
+    "signal_type": "pe_backing",
+    "title": "Private-equity ownership (Rx3 Growth Partners) with scale-up hiring across ops/3PL",
+    "detail": "Manscaped is owned by Rx3 Growth Partners (PE), led by CEO Paul Tran, with explicit 3PL management leadership (Director of 3PL Management Casey Gee) and a VP Operations (Leah Reed). PE-owned, 3PL-driven DTC brands routinely centralize returns/refunds and invest in reverse-logistics tooling during integration; the manual returns process stands out as an inefficiency a returns platform would replace.",
+    "source_url": "https://www.manscaped.com/",
+    "source_name": "Manscaped corporate/leadership context",
+    "source_kind": "web",
+    "captured_at": "2026-08-01T16:18:31+00:00",
+    "occurred_at": "",
+    "confidence": 0.6,
+    "evidence": [
+      "Manscaped owned by Rx3 Growth Partners (PE)",
+      "VP Operations Leah Reed; Director of 3PL Management Casey Gee (leadership, based on search results)",
+      "headless Shopify store with Shop Pay checkout"
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "pe_backing",
+      "title": "Private-equity ownership (Rx3 Growth Partners) with scale-up hiring across ops/3PL",
+      "detail": "Manscaped is owned by Rx3 Growth Partners (PE), led by CEO Paul Tran, with explicit 3PL management leadership (Director of 3PL Management Casey Gee) and a VP Operations (Leah Reed). PE-owned, 3PL-driven DTC brands routinely centralize returns/refunds and invest in reverse-logistics tooling during integration; the manual returns process stands out as an inefficiency a returns platform would replace.",
+      "source_url": "https://www.manscaped.com/",
+      "source_name": "Manscaped corporate/leadership context",
+      "source_kind": "web",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "Manscaped owned by Rx3 Growth Partners (PE)",
+        "VP Operations Leah Reed; Director of 3PL Management Casey Gee (leadership, based on search results)",
+        "headless Shopify store with Shop Pay checkout"
+      ]
+    }
+  }
+]

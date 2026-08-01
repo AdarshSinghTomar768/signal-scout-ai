@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-08-01",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Blueland runs returns on Loop; free 100-day returns",
+      "detail": "Blueland's returns portal (returns.blueland.com) runs on Loop Returns - the noscript tag matches Loop's fingerprint (\"Loop returns doesn't work properly without JavaScript\"). Policy: free domestic returns within a 100-day window from ship date; returns must ship within 15 days of label issuance; refunds in 5-7 business days; hand-soap pumps replaced free within 100 days.",
+      "source_url": "https://returns.blueland.com/",
+      "source_name": "Blueland Returns Portal (Loop Returns)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "Noscript tag on returns.blueland.com matches Loop Returns fingerprint",
+        "blueland.com/pages/return-policy: \"we offer free returns on domestic (USA) orders within a 100 day window after they're shipped\"",
+        "\"We offer free replacements for our pumps and nozzles within 100 days of purchase\""
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "cx_leadership_role",
+      "title": "Blueland hiring Associate Director of Customer Experience (reports to VP of DTC)",
+      "detail": "Blueland posted an Associate Director of Customer Experience role (Prelude Growth board) that manages a small remote team of US employees plus a BPO team, owns CX KPIs and improvement initiatives, and works directly with \"CX vendors (Gorgias, Okendo, Loop, Klaus, etc.)\". The role sits in Growth Marketing and reports to the VP of DTC - the exact buyer/owner for a post-purchase platform.",
+      "source_url": "https://talent.preludegrowth.com/companies/blueland/jobs/36697292-associate-director-of-customer-experience",
+      "source_name": "Prelude Growth Partners job board",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "\"You will lead the planning and execution of various initiatives to achieve CX KPIs... and CX vendors (Gorgias, Okendo, Loop, Klaus, etc.)\"",
+        "\"You will join our Growth Marketing team and report to our VP of DTC.\"",
+        "Manages \"a few U.S. based employees and BPO team members\""
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "stack_fit",
+      "title": "Blueland stack: Shopify + ReCharge subscriptions + CX tools (Gorgias, Okendo, Loop, Klaus)",
+      "detail": "Blueland's own job posting confirms its eCommerce stack (Shopify, ReCharge) and CX tech stack (Gorgias helpdesk, Okendo reviews, Loop returns, Klaus QA). BBB responses confirm ReCharge as its subscription platform (\"we've personally triple-checked our records in Recharge, our subscription platform\"). All components are ClickPost-compatible; the returns competitor (Loop) sits alongside a managed CX vendor suite.",
+      "source_url": "https://talent.preludegrowth.com/companies/blueland/jobs/36697292-associate-director-of-customer-experience",
+      "source_name": "Prelude Growth Partners job board (Blueland posting)",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.8,
+      "evidence": [
+        "\"Familiarity with our eCommerce Stack (Shopify, ReCharge) and CX Tech Stack (Gorgias, Okendo, Loop, Klaus) preferred\"",
+        "BBB response: \"We've personally triple-checked our records in Recharge, our subscription platform\"",
+        "Blueland help center hosted on Gorgias (help.blueland.com)"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "Blueland retail expansion: Target nationwide (1,800+ stores), Costco, Kroger, HEB",
+      "detail": "Blueland announced expansion into Target stores nationwide (1,800+ locations) with exclusive scents in May 2025. Its 2025 Impact Report states Blueland is in \"nearly all Target stores\" and \"all Costco locations in the US,\" with new Kroger and HEB placements and additional warehouses to support retail. Retail growth at this scale typically outpaces returns/logistics back-office capacity.",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNzZ0WTNWcVVEazVKbndnNmpXN3dUS0hSenZkNTZ6WjFHT2ZxcDBHaUhsOUM4Vl9PYVZ0Snc4aGhvaHgyUXVRdjlCVjZnN0Mza2RiNUZTRmJadWdKOWZuRF9KUXZDMTYxQ1ByRC1BRTVRYVBGYVRuekNSTWxlZTkxVjExZllLNDhscXdScnBfSVpBQkk2NDdVaWEzZDR4RENyRDVqMnI2YUd2Nk1fQzFsd29yWHFISUhCZ05TNGdSUnlaaE5TM3NNZEE2NUJaMkxJeXhKano0azNDOVZZTXZTcFZn?oc=5",
+      "source_name": "Business Wire (via Google News)",
+      "source_kind": "news_article",
+      "occurred_at": "2025-05-12",
+      "confidence": 0.6,
+      "evidence": [
+        "Headline: \"Blueland Announces Retail Expansion Into Target Stores Nationwide with New, Exclusive Scents - Business Wire\" (May 12, 2025)",
+        "2025 Impact Report: \"nearly all Target stores\", \"all Costco locations in the US\", new Kroger and HEB placements, additional warehouses"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "Trustpilot/BBB: refunds and return tracking go unresolved; AI-generated responses",
+      "detail": "Trustpilot: \"I returned it via mail on 3/12/26... reached out to their online chat on 3/24/26 to check on the status of my return and when I will receive my refund. I have not got any response from the company.\" BBB (Feb 2026): customer charged for an autoship they say they never agreed to, received \"a response days later that seemed AI generated... I have a charged card, no product & no real person answering me.\" Another BBB complaint: partial refund (~72%) for an order never delivered, with questions about the difference left unanswered.",
+      "source_url": "https://www.trustpilot.com/review/blueland.com",
+      "source_name": "Trustpilot (Blueland)",
+      "source_kind": "review_site",
+      "occurred_at": "2026-03-24",
+      "confidence": 0.5,
+      "evidence": [
+        "Trustpilot (Mar 2026): return sent 3/12/26, status query 3/24/26, \"I have not got any response from the company\"",
+        "BBB (Feb 2026): \"Received a response days later that seemed AI generated... no real person answering me\"",
+        "BBB (Dec 2025 order): partial refund ~72% for never-delivered order; \"Any questions I have sent regarding the difference have gone unanswered\""
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "support_friction",
+      "title": "PissedConsumer/BBB: subscription-cancel and support friction; no phone support",
+      "detail": "PissedConsumer (Aug 2025): pump replacement denied as \"too far beyond\" the ~3-month purchase date; a help request about a recurring order got no reply within 24 hours while the recurring order processed without the added item. Multiple reviews cite no phone number, slow AI-mediated support, and difficulty cancelling autoship. BBB response confirms Blueland uses \"a combination of live agents and AI support.\"",
+      "source_url": "https://blueland.pissedconsumer.com/review.html",
+      "source_name": "PissedConsumer (Blueland)",
+      "source_kind": "review_site",
+      "occurred_at": "2025-08-05",
+      "confidence": 0.5,
+      "evidence": [
+        "PissedConsumer (Lucille P Kmh, Aug 5 2025): \"Replacement denied for timing; recurring order had no reply\"",
+        "\"There is no phone number to call to talk to a human\" (Trustpilot/BBB)",
+        "BBB (Blueland response): \"We do use a combination of live agents and AI support to help customers as quickly as possible\""
+      ]
+    }
+  ],
+  "brand": "Blueland"
+}

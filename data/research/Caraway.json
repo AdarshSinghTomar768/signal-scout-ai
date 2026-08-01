@@ -1,0 +1,106 @@
+{
+  "brand": "Caraway",
+  "as_of": "2026-08-01",
+  "notes": "Caraway = cookware brand carawayhome.com ONLY (NOT Caraway Health / Caraway Therapeutics - different companies). Shopify storefront. Returns portal migrated to an on-domain branded portal at returns.carawayhome.com (Corso's Order Hub style on-domain portal), after Loop Returns was disabled (carawayhome.loopreturns.com shows 'portal currently disabled' and redirects to returns.carawayhome.com). Corso confirmed as vendor: official Corso case study 'How Caraway Home Lifted Conversions and Boosted Revenue Using Corso' (May 2026) covers shipping protection + warranty management, and Corso's platform includes returns/exchanges, warranty claims, order tracking, gift returns. A separate legacy portal caraway-home.fratereturns.com exists for EU/France (Frare Returns). Careers run on JazzHR (carawayhome.applytojob.com) with 2 active postings incl. 'QA Manager, Customer Experience' ($95-105k, remote) and 'Warranty + Support Manager, CX' ($90-110k, remote) - the latter owns warranty claims process and CX platform tooling. Return policy: 30 days, restocking fees possible, warranty@carawayhome.com + Caraway Claim Portal for claims; help@carawayhome.com support; warranty is 1 year US (ceramic) with limited-lifetime on stainless/cast iron.",
+  "signals": [
+    {
+      "category": "hiring",
+      "signal_type": "returns_logistics_ops_role",
+      "title": "Open 'Warranty + Support Manager, CX' role owning warranty claims, RMA and CX platform tooling",
+      "detail": "Caraway (via JazzHR) is hiring a remote Warranty + Support Manager, CX ($90k-$110k) reporting into Associate Director CX, responsible for optimizing the warranty claims process, RMA workflows, returns operational efficiency, and managing CX platforms/tools (with support of BPO). Direct, named ownership of warranty/returns ops at an explicit hiring budget is one of the clearest post-purchase investment signals in this cohort.",
+      "source_url": "https://carawayhome.applytojob.com",
+      "source_name": "Caraway careers (JazzHR ATS)",
+      "source_kind": "job_board",
+      "occurred_at": "2026-07-01",
+      "confidence": 0.8,
+      "evidence": [
+        "Warranty + Support Manager, CX open role, $90,000-$110,000, remote (based on search results)",
+        "role covers warranty claims process optimization, RMA workflows, CX platform tooling",
+        "reports to Associate Director, CX"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "cx_qa_role",
+      "title": "Open 'QA Manager, Customer Experience' role - build QA from zero with AI-assisted CX",
+      "detail": "Caraway's second active JazzHR posting is a QA Manager, Customer Experience ($95k-$105k, remote) tasked with building agent QA from zero across in-house + BPO teams, integrating AI-assisted CX QA and reporting to the Director of CX. Investing in CX QA tooling and agent-coverage infrastructure signals scaled customer-experience operations where returns platform integration would land.",
+      "source_url": "https://carawayhome.applytojob.com",
+      "source_name": "Caraway careers (JazzHR ATS)",
+      "source_kind": "job_board",
+      "occurred_at": "2026-07-01",
+      "confidence": 0.8,
+      "evidence": [
+        "QA Manager, Customer Experience open role, $95,000-$105,000, remote (based on search results)",
+        "build agent QA from zero, in-house + BPO, AI-assisted CX QA",
+        "reports to Director of CX"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "return_friction",
+      "title": "BBB + Reddit: no phone support, warranty denials for ceramic chipping, return-label friction",
+      "detail": "BBB complaints for Caraway Home (New York) include: 'no access to a customer service representative or telephone line... only access is via email', warranty claims for ceramic chipping denied as 'not a manufacturing defect' with photos required of every piece ('only allow you to upload a single picture'), a return policy that may subject returns to restocking/shipping fees, and a customer who 'lost 8 hours' repacking boxes. r/Cooking ('Caraway Cookware is a Trap') describes over a month of back-and-forth before a replacement. The recurring theme is manual, email-only resolution of return/warranty cases - high-value opportunity for a returns/claims workflow product.",
+      "source_url": "https://www.bbb.org/us/ny/new-york/profile/home-accessories/caraway-home-inc-0121-87153437/complaints",
+      "source_name": "Better Business Bureau (Caraway Home)",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "There is no access to a customer service representative or telephone line",
+        "the reported chipping is not considered a manufacturing defect under our warranty policy",
+        "you must include pictures of every piece... only allow you to upload a single picture"
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "vendor_migration",
+      "title": "Migrated off Loop Returns to an on-domain Corso portal (returns.carawayhome.com)",
+      "detail": "Caraway's returns portal was formerly Loop Returns (carawayhome.loopreturns.com) - now disabled with a message pointing to returns.carawayhome.com. The current portal is an on-domain branded returns experience consistent with Corso's Order Hub; Corso is confirmed as vendor via its official case study (shipping protection, warranty management, returns/exchanges). A legacy Frare Returns portal (caraway-home.fratereturns.com) serves EU/France. Recent returns-vendor migration at scale = active post-purchase stack decision-making.",
+      "source_url": "https://returns.carawayhome.com/",
+      "source_name": "Caraway returns portal",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "carawayhome.loopreturns.com: 'Our returns portal is currently disabled. Start your return/exchange... returns.carawayhome.com'",
+        "returns.carawayhome.com/return-status exists (branded on-domain portal)",
+        "Corso case study: 'How Caraway Home Lifted Conversions and Boosted Revenue Using Corso' (corso.com/case-studies, May 2026)",
+        "caraway-home.fratereturns.com (Frare Returns) for EU/France"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "Largest retail expansion to date: 500+ Walmart stores (July 2026), ~$300M run-rate",
+      "detail": "Caraway launched in 500+ Walmart stores on July 13, 2026 (largest retail expansion; same-day delivery to ~50% of US), on top of Target (2022), Container Store (2023), Crate & Barrel, Costco, Macy's, Dillard's. D2C Times reports annualized revenue 'comfortably above $300M' by mid-2026 (up from ~$130M late 2023) and notes wholesale is the fastest-growing channel with a projected 50/50 DTC/wholesale split. Retail partners offer buy-online-return-in-store, increasing cross-channel returns complexity. $70.3M raised across three rounds ($35M in 2022 led by McCarthy Capital).",
+      "source_url": "https://www.prnewswire.com/news-releases/caraway-expands-retail-presence-with-walmart-launch-302823901.html",
+      "source_name": "PR Newswire (Caraway)",
+      "source_kind": "press",
+      "occurred_at": "2026-07-13",
+      "confidence": 0.9,
+      "evidence": [
+        "available in more than 500 Walmart stores... same-day delivery for approximately 50% of the U.S. population",
+        "serving more than 2.5M households; 200,000+ five-star reviews",
+        "annualized revenue comfortably above $300M (D2C Times, July 2026)",
+        "raised $70.3 million across three funding rounds"
+      ]
+    },
+    {
+      "category": "trigger_event",
+      "signal_type": "policy_change",
+      "title": "Corso-backed claims + 'Caraway Claim Portal' for warranty; reverse-logistics work with ITS Logistics",
+      "detail": "Caraway's FAQ/returns pages now reference a 'Caraway Claim Portal' for warranty submissions and Corso handles shipping protection, warranty and claims (per Corso case study and FAQ: 'To submit a new claim, use the Caraway Claim Portal'). Supply Chain Dive (July 29, 2026) details ITS Logistics handling parcel management, reverse logistics and inventory for Caraway, with a 20% parcel-cost reduction via live rate-shopping and custom reverse-logistics workflows, and Caraway becoming first tenant of ITS's new York, PA DC (Q3 2026). Formalized claims portal + outsourced reverse logistics = defined, instrumentable returns infrastructure.",
+      "source_url": "https://www.supplychaindive.com/news/caraway-homes-3pl-collaboration-drives-parcel-savings-returns-benefits/826398/",
+      "source_name": "Supply Chain Dive",
+      "source_kind": "press",
+      "occurred_at": "2026-07-29",
+      "confidence": 0.8,
+      "evidence": [
+        "To submit a new claim, use the Caraway Claim Portal (FAQ)",
+        "Corso: 'Caraway has played a key role in elevating our customer experience, particularly with their shipping protection and warranty management'",
+        "ITS Logistics: parcel management, reverse logistics, inventory management; 20% parcel-cost reduction",
+        "Caraway to become first tenant in ITS 708,000-sq-ft York, PA DC in Q3 2026"
+      ]
+    }
+  ]
+}

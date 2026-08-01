@@ -1,0 +1,121 @@
+[
+  {
+    "brand": "Beardbrand",
+    "category": "tech_stack",
+    "signal_type": "uses_competitor",
+    "title": "Returns & exchanges run through CustomerDesk self-service portal (beardbrand.customerdesk.io)",
+    "detail": "Beardbrand's Returns & Exchanges page routes customers to 'Start Your Return or Exchange' at beardbrand.customerdesk.io - a CustomerDesk (customerdesk.io) self-service returns portal. The page is JavaScript-rendered so underlying SaaS/vendor details aren't inspectable from static fetch, but the portal domain confirms a third-party returns tool is in place for a brand of this size.",
+    "source_url": "https://beardbrand.customerdesk.io",
+    "source_name": "CustomerDesk portal (Beardbrand)",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:33+00:00",
+    "occurred_at": "",
+    "confidence": 0.7,
+    "evidence": [
+      "Start Your Return or Exchange button links to beardbrand.customerdesk.io",
+      "CustomerDesk self-service portal domain",
+      "portal is JS-only (no static DOM content)"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Returns & exchanges run through CustomerDesk self-service portal (beardbrand.customerdesk.io)",
+      "detail": "Beardbrand's Returns & Exchanges page routes customers to 'Start Your Return or Exchange' at beardbrand.customerdesk.io - a CustomerDesk (customerdesk.io) self-service returns portal. The page is JavaScript-rendered so underlying SaaS/vendor details aren't inspectable from static fetch, but the portal domain confirms a third-party returns tool is in place for a brand of this size.",
+      "source_url": "https://beardbrand.customerdesk.io",
+      "source_name": "CustomerDesk portal (Beardbrand)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "Start Your Return or Exchange button links to beardbrand.customerdesk.io",
+        "CustomerDesk self-service portal domain",
+        "portal is JS-only (no static DOM content)"
+      ]
+    }
+  },
+  {
+    "brand": "Beardbrand",
+    "category": "complaints",
+    "signal_type": "product_quality_noise",
+    "title": "r/BeardTalk: muru-muru Utility Balm crystallization and 'rough patch' - founder acknowledged and fixed",
+    "detail": "A Reddit thread (r/BeardTalk, 'Is Beardbrand just not great anymore?') reports balm crystallizing within a month; founder Eric Bandholz responded directly on the thread and in a video, admitting a 'rough patch' and explaining the muru-muru formula was replaced because 'it didn't work and the product wasn't the texture our customers preferred'. This shows product/formula issues handled manually by the founder rather than any systematic returns workflow.",
+    "source_url": "https://www.reddit.com/r/BeardTalk/comments/190enyq/is_beardbrand_just_not_great_anymore/",
+    "source_name": "Reddit r/BeardTalk",
+    "source_kind": "reddit",
+    "captured_at": "2026-08-01T16:18:33+00:00",
+    "occurred_at": "2023-12-01",
+    "confidence": 0.6,
+    "evidence": [
+      "within a month the [balm] was completely crystallized throughout",
+      "We're still great, but we definitely went through a rough patch (founder response)",
+      "we went back to the [original formula]"
+    ],
+    "raw": {
+      "category": "complaints",
+      "signal_type": "product_quality_noise",
+      "title": "r/BeardTalk: muru-muru Utility Balm crystallization and 'rough patch' - founder acknowledged and fixed",
+      "detail": "A Reddit thread (r/BeardTalk, 'Is Beardbrand just not great anymore?') reports balm crystallizing within a month; founder Eric Bandholz responded directly on the thread and in a video, admitting a 'rough patch' and explaining the muru-muru formula was replaced because 'it didn't work and the product wasn't the texture our customers preferred'. This shows product/formula issues handled manually by the founder rather than any systematic returns workflow.",
+      "source_url": "https://www.reddit.com/r/BeardTalk/comments/190enyq/is_beardbrand_just_not_great_anymore/",
+      "source_name": "Reddit r/BeardTalk",
+      "source_kind": "reddit",
+      "occurred_at": "2023-12-01",
+      "confidence": 0.6,
+      "evidence": [
+        "within a month the [balm] was completely crystallized throughout",
+        "We're still great, but we definitely went through a rough patch (founder response)",
+        "we went back to the [original formula]"
+      ]
+    }
+  },
+  {
+    "brand": "Beardbrand",
+    "category": "tech_stack",
+    "signal_type": "stack_fit",
+    "title": "Shopify storefront + CustomerDesk portal + strong satisfaction-guarantee return policy",
+    "detail": "Beardbrand runs on Shopify (beardbrand.com) with a 100% satisfaction guarantee (full refunds up to ~120 days, store credit after, free swaps, free replacement for lost/stolen packages). The combination of a generous refund policy, Shopify storefront and a lightweight third-party returns portal makes it a candidate for returns-platform replacement or upgrade if volume justifies it.",
+    "source_url": "https://www.beardbrand.com/pages/returns-exchanges",
+    "source_name": "Beardbrand Returns & Exchanges",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:33+00:00",
+    "occurred_at": "",
+    "confidence": 0.8,
+    "evidence": [
+      "100% satisfaction guarantee... full refunds (including shipping) up to ~120 days",
+      "Swaps are always free",
+      "Shopify storefront (beardbrand.com/pages/*)"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "stack_fit",
+      "title": "Shopify storefront + CustomerDesk portal + strong satisfaction-guarantee return policy",
+      "detail": "Beardbrand runs on Shopify (beardbrand.com) with a 100% satisfaction guarantee (full refunds up to ~120 days, store credit after, free swaps, free replacement for lost/stolen packages). The combination of a generous refund policy, Shopify storefront and a lightweight third-party returns portal makes it a candidate for returns-platform replacement or upgrade if volume justifies it.",
+      "source_url": "https://www.beardbrand.com/pages/returns-exchanges",
+      "source_name": "Beardbrand Returns & Exchanges",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.8,
+      "evidence": [
+        "100% satisfaction guarantee... full refunds (including shipping) up to ~120 days",
+        "Swaps are always free",
+        "Shopify storefront (beardbrand.com/pages/*)"
+      ]
+    }
+  },
+  {
+    "brand": "Beardbrand",
+    "category": "growth",
+    "signal_type": "channel_expansion",
+    "title": "Inside Beardbrand\u2019s Expansion Plan - Practical Ecommerce",
+    "detail": "News headline: \u201cInside Beardbrand\u2019s Expansion Plan - Practical Ecommerce\u201d",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JUjBBakF5MkJXa1ZCWkpHT0ZWSEJFSGFQWHFWRllKSmlqMWxDY1dadmE3SmE5SHBPQ0NIRmUtTXVWS3JRWlQzeW5vUlJ2YkU3M1VyMERsa1BMX2xlNlctNWdxSm16enJaVWJ2c2dEbmtCX3BVT1hF?oc=5",
+    "source_name": "Google News",
+    "source_kind": "news_rss",
+    "captured_at": "2026-08-01T16:18:34+00:00",
+    "occurred_at": "Fri, 08 May 2026 07:00:00 GMT",
+    "confidence": 0.4,
+    "evidence": [
+      "Inside Beardbrand\u2019s Expansion Plan - Practical Ecommerce"
+    ],
+    "raw": {}
+  }
+]

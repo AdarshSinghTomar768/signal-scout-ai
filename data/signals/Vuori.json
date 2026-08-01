@@ -1,0 +1,170 @@
+[
+  {
+    "brand": "Vuori",
+    "category": "tech_stack",
+    "signal_type": "uses_competitor",
+    "title": "Vuori returns run on Happy Returns (Return Bar drop-off + free labels)",
+    "detail": "Vuori's return portal offers box-free, printerless returns via Happy Returns Return Bars plus free USPS/UPS labels; 120-day return window; refunds initiated at scan for Happy Returns drop-offs; no direct exchanges (Return & Rebuy model). \"Select 'Drop off at a Return Bar' (Happy Returns)... The associate will scan your code, take the item, and initiate your refund immediately.\"",
+    "source_url": "https://help.vuoriclothing.com/en_us/how-to-create-a-return-SkBv8QGVq",
+    "source_name": "Vuori Help Center (return instructions)",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:19+00:00",
+    "occurred_at": "",
+    "confidence": 0.8,
+    "evidence": [
+      "Help center: \"use the above form to process a free return\" via the Vuori return portal",
+      "\"Start your return by clicking HERE... You will need your order number and order email to create a free return label.\"",
+      "Third-party guide (TheReturnGuide, Apr 2026): \"the ultra-popular, box-free Happy Returns method... refund initiated the moment the clerk scans your QR code\""
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Vuori returns run on Happy Returns (Return Bar drop-off + free labels)",
+      "detail": "Vuori's return portal offers box-free, printerless returns via Happy Returns Return Bars plus free USPS/UPS labels; 120-day return window; refunds initiated at scan for Happy Returns drop-offs; no direct exchanges (Return & Rebuy model). \"Select 'Drop off at a Return Bar' (Happy Returns)... The associate will scan your code, take the item, and initiate your refund immediately.\"",
+      "source_url": "https://help.vuoriclothing.com/en_us/how-to-create-a-return-SkBv8QGVq",
+      "source_name": "Vuori Help Center (return instructions)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.8,
+      "evidence": [
+        "Help center: \"use the above form to process a free return\" via the Vuori return portal",
+        "\"Start your return by clicking HERE... You will need your order number and order email to create a free return label.\"",
+        "Third-party guide (TheReturnGuide, Apr 2026): \"the ultra-popular, box-free Happy Returns method... refund initiated the moment the clerk scans your QR code\""
+      ]
+    }
+  },
+  {
+    "brand": "Vuori",
+    "category": "growth",
+    "signal_type": "channel_expansion",
+    "title": "Vuori opens 11 US stores in <2 months; targets 300 stores globally by 2030 (20 in China by 2027)",
+    "detail": "Vuori accelerated US retail expansion with 11 store openings in less than two months (July 2026), including Boston, Portland, Chicago, Nashville and Fort Worth. President Ashley Kechter told the WSJ the brand plans to grow China stores from 8 to 20 by end of 2027 (Shanghai/Beijing clusters) as part of a goal of 300+ stores globally by 2030 (from ~100). Retail is a key lever for customer engagement and returns footprint.",
+    "source_url": "https://insideretail.us/vuori-ramps-up-retail-expansion-with-11-store-us-rollout/",
+    "source_name": "Inside Retail US",
+    "source_kind": "news_article",
+    "captured_at": "2026-08-01T16:18:19+00:00",
+    "occurred_at": "2026-07-27",
+    "confidence": 0.8,
+    "evidence": [
+      "\"opening 11 new stores in less than two months\" (Inside Retail US, Jul 27 2026)",
+      "Vuori LinkedIn (Jul 22 2026): \"We recently opened 11 new Vuori retail stores across the US in less than 2 months...\" with quote from Catherine Pike, SVP of Retail",
+      "Inside Retail Asia (Jun 26 2026): \"aim to increase its China store count from eight to 20 by the end of next year... global store network to more than 300 locations by 2030\""
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "Vuori opens 11 US stores in <2 months; targets 300 stores globally by 2030 (20 in China by 2027)",
+      "detail": "Vuori accelerated US retail expansion with 11 store openings in less than two months (July 2026), including Boston, Portland, Chicago, Nashville and Fort Worth. President Ashley Kechter told the WSJ the brand plans to grow China stores from 8 to 20 by end of 2027 (Shanghai/Beijing clusters) as part of a goal of 300+ stores globally by 2030 (from ~100). Retail is a key lever for customer engagement and returns footprint.",
+      "source_url": "https://insideretail.us/vuori-ramps-up-retail-expansion-with-11-store-us-rollout/",
+      "source_name": "Inside Retail US",
+      "source_kind": "news_article",
+      "occurred_at": "2026-07-27",
+      "confidence": 0.8,
+      "evidence": [
+        "\"opening 11 new stores in less than two months\" (Inside Retail US, Jul 27 2026)",
+        "Vuori LinkedIn (Jul 22 2026): \"We recently opened 11 new Vuori retail stores across the US in less than 2 months...\" with quote from Catherine Pike, SVP of Retail",
+        "Inside Retail Asia (Jun 26 2026): \"aim to increase its China store count from eight to 20 by the end of next year... global store network to more than 300 locations by 2030\""
+      ]
+    }
+  },
+  {
+    "brand": "Vuori",
+    "category": "hiring",
+    "signal_type": "returns_logistics_ops_role",
+    "title": "Vuori hiring Sr. Director, Supply Chain Operations ($215K-$288K) incl. returns operations",
+    "detail": "Vuori posted a Sr. Director, Supply Chain Operations role ($215,300-$288,225) owning \"end-to-end physical inventory integrity across Vuori's global distribution network, including fulfillment centers, retail stores, and returns operations,\" plus wholesale customer service ops, ATS/ATP governance, and order visibility/fulfillment performance. Requires 12+ years in sales/supply/customer operations and 7+ years of people leadership.",
+    "source_url": "https://startup.jobs/sr-director-supply-chain-operations-vuori-inc-8039758",
+    "source_name": "Startup.jobs (Vuori, Inc. posting)",
+    "source_kind": "job_board",
+    "captured_at": "2026-08-01T16:18:19+00:00",
+    "occurred_at": "",
+    "confidence": 0.6,
+    "evidence": [
+      "\"Own end-to-end physical inventory integrity across Vuori's global distribution network, including fulfillment centers, retail stores, and returns operations\"",
+      "Salary $215,300 - $288,225; two focus areas: Wholesale Sales Operations & Global Physical Inventory Management",
+      "Also hiring Sr. Director, Data Science & AI (SmartRecruiters) as it \"accelerates transformation into an enterprise powered by data and AI\""
+    ],
+    "raw": {
+      "category": "hiring",
+      "signal_type": "returns_logistics_ops_role",
+      "title": "Vuori hiring Sr. Director, Supply Chain Operations ($215K-$288K) incl. returns operations",
+      "detail": "Vuori posted a Sr. Director, Supply Chain Operations role ($215,300-$288,225) owning \"end-to-end physical inventory integrity across Vuori's global distribution network, including fulfillment centers, retail stores, and returns operations,\" plus wholesale customer service ops, ATS/ATP governance, and order visibility/fulfillment performance. Requires 12+ years in sales/supply/customer operations and 7+ years of people leadership.",
+      "source_url": "https://startup.jobs/sr-director-supply-chain-operations-vuori-inc-8039758",
+      "source_name": "Startup.jobs (Vuori, Inc. posting)",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "\"Own end-to-end physical inventory integrity across Vuori's global distribution network, including fulfillment centers, retail stores, and returns operations\"",
+        "Salary $215,300 - $288,225; two focus areas: Wholesale Sales Operations & Global Physical Inventory Management",
+        "Also hiring Sr. Director, Data Science & AI (SmartRecruiters) as it \"accelerates transformation into an enterprise powered by data and AI\""
+      ]
+    }
+  },
+  {
+    "brand": "Vuori",
+    "category": "complaints",
+    "signal_type": "refund_issue",
+    "title": "BBB complaints: missing items refused reship/refund; AI-only support; carrier claim deadlock",
+    "detail": "BBB complaints describe orders arriving with items missing and Vuori refusing reshipment or a \"one-time exception,\" directing customers to open a carrier claim they cannot initiate as the recipient (only the shipper can). One Nov 2025 complaint: 2 of 6 items missing, only \"automated responses from an artificial-intelligence system,\" two-plus weeks with no resolution. Another cites a $3,258.56 order stuck at the shipping facility for 22 days with no movement.",
+    "source_url": "https://www.bbb.org/us/ca/encinitas/profile/clothing/vuori-1126-172016285/complaints",
+    "source_name": "BBB (Vuori)",
+    "source_kind": "review_site",
+    "captured_at": "2026-08-01T16:18:19+00:00",
+    "occurred_at": "2026-05-24",
+    "confidence": 0.6,
+    "evidence": [
+      "\"I also requested a one-time exception to help resolve the matter, but they refused\" and \"delivery confirmation does not show whether the package arrived intact\"",
+      "\"I only received automated responses from an artificial-intelligence system stating that someone would reach out to me later. I have been reaching out every day since December 4, and it has now been over two weeks with no response\" (Nov 2025 order, 2 items missing)",
+      "\"It has been 22 days since I placed this order totaling $3,258.56, and have yet to receive any of what I purchased\" (order placed 1/27/26)"
+    ],
+    "raw": {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "BBB complaints: missing items refused reship/refund; AI-only support; carrier claim deadlock",
+      "detail": "BBB complaints describe orders arriving with items missing and Vuori refusing reshipment or a \"one-time exception,\" directing customers to open a carrier claim they cannot initiate as the recipient (only the shipper can). One Nov 2025 complaint: 2 of 6 items missing, only \"automated responses from an artificial-intelligence system,\" two-plus weeks with no resolution. Another cites a $3,258.56 order stuck at the shipping facility for 22 days with no movement.",
+      "source_url": "https://www.bbb.org/us/ca/encinitas/profile/clothing/vuori-1126-172016285/complaints",
+      "source_name": "BBB (Vuori)",
+      "source_kind": "review_site",
+      "occurred_at": "2026-05-24",
+      "confidence": 0.6,
+      "evidence": [
+        "\"I also requested a one-time exception to help resolve the matter, but they refused\" and \"delivery confirmation does not show whether the package arrived intact\"",
+        "\"I only received automated responses from an artificial-intelligence system stating that someone would reach out to me later. I have been reaching out every day since December 4, and it has now been over two weeks with no response\" (Nov 2025 order, 2 items missing)",
+        "\"It has been 22 days since I placed this order totaling $3,258.56, and have yet to receive any of what I purchased\" (order placed 1/27/26)"
+      ]
+    }
+  },
+  {
+    "brand": "Vuori",
+    "category": "tech_stack",
+    "signal_type": "stack_fit",
+    "title": "Vuori stack: Shopify + ERP (Dynamics 365/SAP) + Tableau/Power BI",
+    "detail": "Vuori's Sr. Director, Supply Chain Operations job posting lists \"Preferred Systems Experience: Shopify, ERP platforms (Microsoft Dynamics 365, SAP), Tableau / Power BI / Valo, Customer support platforms, Revenue intelligence tools.\" Confirms a ClickPost-compatible commerce stack (Shopify) alongside ERP modernization as the company scales.",
+    "source_url": "https://www.talent.com/view?id=624116347731250668",
+    "source_name": "Talent.com (Vuori Sr. Director Supply Chain Ops posting)",
+    "source_kind": "job_board",
+    "captured_at": "2026-08-01T16:18:19+00:00",
+    "occurred_at": "",
+    "confidence": 0.6,
+    "evidence": [
+      "\"Preferred Systems Experience: Shopify; ERP platforms (Microsoft Dynamics 365, SAP); Tableau / Power BI / Valo; Customer support platforms; Revenue intelligence tools\"",
+      "Role also owns \"the wholesale sales and customer service technology stack\""
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "stack_fit",
+      "title": "Vuori stack: Shopify + ERP (Dynamics 365/SAP) + Tableau/Power BI",
+      "detail": "Vuori's Sr. Director, Supply Chain Operations job posting lists \"Preferred Systems Experience: Shopify, ERP platforms (Microsoft Dynamics 365, SAP), Tableau / Power BI / Valo, Customer support platforms, Revenue intelligence tools.\" Confirms a ClickPost-compatible commerce stack (Shopify) alongside ERP modernization as the company scales.",
+      "source_url": "https://www.talent.com/view?id=624116347731250668",
+      "source_name": "Talent.com (Vuori Sr. Director Supply Chain Ops posting)",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "\"Preferred Systems Experience: Shopify; ERP platforms (Microsoft Dynamics 365, SAP); Tableau / Power BI / Valo; Customer support platforms; Revenue intelligence tools\"",
+        "Role also owns \"the wholesale sales and customer service technology stack\""
+      ]
+    }
+  }
+]

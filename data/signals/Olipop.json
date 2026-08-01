@@ -1,0 +1,224 @@
+[
+  {
+    "brand": "Olipop",
+    "category": "growth",
+    "signal_type": "scale_inflection",
+    "title": "$1.85B valuation on a $50M round (Feb 2025)",
+    "detail": "Olipop raised a $50M round that valued the prebiotic soda brand at $1.85B (Bloomberg, Feb 2025; search snippet). Rapid scale drives subscription and replenishment volume, expanding post-purchase touchpoints.",
+    "source_url": "",
+    "source_name": "Bloomberg",
+    "source_kind": "press",
+    "captured_at": "2026-08-01T16:18:26+00:00",
+    "occurred_at": "2025-02",
+    "confidence": 0.5,
+    "evidence": [
+      "Valued at $1.85B in a $50M round (Bloomberg, Feb 2025 - search snippet)"
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "scale_inflection",
+      "title": "$1.85B valuation on a $50M round (Feb 2025)",
+      "detail": "Olipop raised a $50M round that valued the prebiotic soda brand at $1.85B (Bloomberg, Feb 2025; search snippet). Rapid scale drives subscription and replenishment volume, expanding post-purchase touchpoints.",
+      "source_url": "",
+      "source_name": "Bloomberg",
+      "source_kind": "press",
+      "occurred_at": "2025-02",
+      "confidence": 0.5,
+      "evidence": [
+        "Valued at $1.85B in a $50M round (Bloomberg, Feb 2025 - search snippet)"
+      ]
+    }
+  },
+  {
+    "brand": "Olipop",
+    "category": "growth",
+    "signal_type": "channel_expansion",
+    "title": "~67,000 retail stores plus ReTextion subscription management",
+    "detail": "Olipop reports distribution in ~67,000 stores and manages subscriptions through the ReTextion subscription app on Shopify (search snippets/conversation). Retail plus subscription growth increases order-management and post-purchase support load.",
+    "source_url": "https://drinkolipop.com/pages/faq",
+    "source_name": "Olipop FAQ",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:26+00:00",
+    "occurred_at": "",
+    "confidence": 0.5,
+    "evidence": [
+      "~67,000 stores (search snippet)",
+      "ReTextion subscription management app (search snippet)"
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "~67,000 retail stores plus ReTextion subscription management",
+      "detail": "Olipop reports distribution in ~67,000 stores and manages subscriptions through the ReTextion subscription app on Shopify (search snippets/conversation). Retail plus subscription growth increases order-management and post-purchase support load.",
+      "source_url": "https://drinkolipop.com/pages/faq",
+      "source_name": "Olipop FAQ",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "~67,000 stores (search snippet)",
+        "ReTextion subscription management app (search snippet)"
+      ]
+    }
+  },
+  {
+    "brand": "Olipop",
+    "category": "hiring",
+    "signal_type": "operations_role",
+    "title": "Supply-chain hiring wave on Greenhouse: Manager Supply Chain Productivity, Sr. Manager Materials Planning, VP FP&A",
+    "detail": "~9 active roles on Olipop's Greenhouse board (startup.jobs, July 2026) include Manager, Supply Chain Productivity & Solutions (Remote), VP FP&A, Sr. Manager Materials Planning, and Director eRetail & Retail Media Networks. Heavy operations/supply-chain hiring correlates with scale-up in order fulfillment and replenishment.",
+    "source_url": "https://job-boards.greenhouse.io/olipop",
+    "source_name": "Olipop careers (Greenhouse ATS)",
+    "source_kind": "job_board",
+    "captured_at": "2026-08-01T16:18:26+00:00",
+    "occurred_at": "2026-07-16",
+    "confidence": 0.7,
+    "evidence": [
+      "Manager, Supply Chain Productivity & Solutions (Remote)",
+      "VP FP&A",
+      "Sr. Manager Materials Planning",
+      "Director eRetail & Retail Media Networks"
+    ],
+    "raw": {
+      "category": "hiring",
+      "signal_type": "operations_role",
+      "title": "Supply-chain hiring wave on Greenhouse: Manager Supply Chain Productivity, Sr. Manager Materials Planning, VP FP&A",
+      "detail": "~9 active roles on Olipop's Greenhouse board (startup.jobs, July 2026) include Manager, Supply Chain Productivity & Solutions (Remote), VP FP&A, Sr. Manager Materials Planning, and Director eRetail & Retail Media Networks. Heavy operations/supply-chain hiring correlates with scale-up in order fulfillment and replenishment.",
+      "source_url": "https://job-boards.greenhouse.io/olipop",
+      "source_name": "Olipop careers (Greenhouse ATS)",
+      "source_kind": "job_board",
+      "occurred_at": "2026-07-16",
+      "confidence": 0.7,
+      "evidence": [
+        "Manager, Supply Chain Productivity & Solutions (Remote)",
+        "VP FP&A",
+        "Sr. Manager Materials Planning",
+        "Director eRetail & Retail Media Networks"
+      ]
+    }
+  },
+  {
+    "brand": "Olipop",
+    "category": "tech_stack",
+    "signal_type": "no_returns_solution",
+    "title": "45-day email-based refund; no returns portal",
+    "detail": "No third-party returns portal identified for Olipop; refunds are handled by email with a 45-day window (per Thrifle/search snippet) on a Shopify storefront. The absence of any returns/claims vendor is a gap a returns platform could fill.",
+    "source_url": "https://thrifle.com/return-policy/olipop",
+    "source_name": "Thrifle",
+    "source_kind": "web",
+    "captured_at": "2026-08-01T16:18:26+00:00",
+    "occurred_at": "",
+    "confidence": 0.5,
+    "evidence": [
+      "45-day refund window (search snippet)",
+      "Email-based refund process",
+      "No third-party returns vendor detected"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "no_returns_solution",
+      "title": "45-day email-based refund; no returns portal",
+      "detail": "No third-party returns portal identified for Olipop; refunds are handled by email with a 45-day window (per Thrifle/search snippet) on a Shopify storefront. The absence of any returns/claims vendor is a gap a returns platform could fill.",
+      "source_url": "https://thrifle.com/return-policy/olipop",
+      "source_name": "Thrifle",
+      "source_kind": "web",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "45-day refund window (search snippet)",
+        "Email-based refund process",
+        "No third-party returns vendor detected"
+      ]
+    }
+  },
+  {
+    "brand": "Olipop",
+    "category": "complaints",
+    "signal_type": "support_friction",
+    "title": "Trustpilot: 'Company has some growing pains sometimes'",
+    "detail": "Trustpilot reviews for drinkolipop.com (profile active since Dec 2021) include mixed feedback about growing pains in service/fulfillment. Low-confidence; based on search snippet only, no direct page fetch.",
+    "source_url": "https://www.trustpilot.com/review/drinkolipop.com",
+    "source_name": "Trustpilot",
+    "source_kind": "review_site",
+    "captured_at": "2026-08-01T16:18:26+00:00",
+    "occurred_at": "2021-12-03",
+    "confidence": 0.4,
+    "evidence": [
+      "Review excerpt: 'Company has some growing pains sometimes' (search snippet)",
+      "Profile active since 2021-12-03"
+    ],
+    "raw": {
+      "category": "complaints",
+      "signal_type": "support_friction",
+      "title": "Trustpilot: 'Company has some growing pains sometimes'",
+      "detail": "Trustpilot reviews for drinkolipop.com (profile active since Dec 2021) include mixed feedback about growing pains in service/fulfillment. Low-confidence; based on search snippet only, no direct page fetch.",
+      "source_url": "https://www.trustpilot.com/review/drinkolipop.com",
+      "source_name": "Trustpilot",
+      "source_kind": "review_site",
+      "occurred_at": "2021-12-03",
+      "confidence": 0.4,
+      "evidence": [
+        "Review excerpt: 'Company has some growing pains sometimes' (search snippet)",
+        "Profile active since 2021-12-03"
+      ]
+    }
+  },
+  {
+    "brand": "Olipop",
+    "category": "hiring",
+    "signal_type": "returns_logistics_ops_role",
+    "title": "Manager, Supply Chain Productivity & Solutions",
+    "detail": "Open role on Greenhouse: \u201cManager, Supply Chain Productivity & Solutions\u201d (Remote).",
+    "source_url": "https://job-boards.greenhouse.io/olipop/jobs/7806565003",
+    "source_name": "drinkolipop.com careers (Greenhouse)",
+    "source_kind": "job_board",
+    "captured_at": "2026-08-01T16:18:26+00:00",
+    "occurred_at": "2026-07-16T09:05:29-04:00",
+    "confidence": 0.9,
+    "evidence": [
+      "Open role on Greenhouse: \u201cManager, Supply Chain Productivity & Solutions\u201d (Remote)."
+    ],
+    "raw": {
+      "title": "Manager, Supply Chain Productivity & Solutions",
+      "url": "https://job-boards.greenhouse.io/olipop/jobs/7806565003",
+      "location": "Remote",
+      "updated_at": "2026-07-16T09:05:29-04:00",
+      "department": "",
+      "internal": false
+    }
+  },
+  {
+    "brand": "Olipop",
+    "category": "growth",
+    "signal_type": "channel_expansion",
+    "title": "How prebiotic soda Olipop leveraged social media to grow from a $100,000 investment to a $1.85 billion brand on shelves at Walmart, Target, and Whole Foods - Fortune",
+    "detail": "News headline: \u201cHow prebiotic soda Olipop leveraged social media to grow from a $100,000 investment to a $1.85 billion brand on shelves at Walmart, Target, and Whole Foods - Fortune\u201d",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzZvblA3aWlTTmxxWU5hekh1MVA0WHNoWWZqVUp4YkJKV2x4bHoySkVxOUNaWG5KZ05UemcxN3oyakltYnNmVmtTdnZLanNrSFFSYlNab2JnMjNyVUtHWVA2THR5Q2lxUnd0TU10bTlaN2M3T1psQVYyR1BoYUlwTmU2dV9ZTlE?oc=5",
+    "source_name": "Google News",
+    "source_kind": "news_rss",
+    "captured_at": "2026-08-01T16:18:27+00:00",
+    "occurred_at": "Thu, 01 May 2025 07:00:00 GMT",
+    "confidence": 0.4,
+    "evidence": [
+      "How prebiotic soda Olipop leveraged social media to grow from a $100,000 investment to a $1.85 billion brand on shelves at Walmart, Target, and Whole Foods - Fortune"
+    ],
+    "raw": {}
+  },
+  {
+    "brand": "Olipop",
+    "category": "growth",
+    "signal_type": "funding_round",
+    "title": "OLIPOP valuation reaches $1.85 billion following Series C funding - Beverage Industry",
+    "detail": "News headline: \u201cOLIPOP valuation reaches $1.85 billion following Series C funding - Beverage Industry\u201d",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGdOVm0yd2VzUlhuNnlaOVFndHBFRWZ4NVZWM0lyLW9lTDlvQ2RLQ0FfZVpCeVhOV2xDbmZaZllWdHBybHBERHp2ZFhTejBGTXVkLTVhTWtjLTk3WGRiQUJSU0E1WUlFSVd6Ql9BbzMzR1ZTa0NDYlZnelNrTUt1VTFNV29YWTlFek4tLW03Qkd0emZuUVFCQnJSTl9xZ2I0S2ROR2lvOFBlQQ?oc=5",
+    "source_name": "Google News",
+    "source_kind": "news_rss",
+    "captured_at": "2026-08-01T16:18:27+00:00",
+    "occurred_at": "Wed, 12 Feb 2025 08:00:00 GMT",
+    "confidence": 0.4,
+    "evidence": [
+      "OLIPOP valuation reaches $1.85 billion following Series C funding - Beverage Industry"
+    ],
+    "raw": {}
+  }
+]

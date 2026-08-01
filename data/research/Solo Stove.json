@@ -1,0 +1,101 @@
+{
+  "as_of": "2026-08-01",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Solo Stove returns run on Narvar self-service portal; 15% restocking fee",
+      "detail": "Solo Stove's self-service returns use Narvar (returns.narvar.com/solostove). Policy: within 30 days refund to original payment minus a 15% restocking fee per item; 31-90 days store credit only (same fee); refunds processed 10-14 business days after inspection; premium shipping and free gifts not refunded. Holiday returns 11/1-1/15 full refund minus same 15% fee.",
+      "source_url": "https://returns.narvar.com/solostove/returns?locale=en_US",
+      "source_name": "Solo Stove Return Portal (Narvar)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "Return portal served at returns.narvar.com/solostove",
+        "\"Within 30 days: Refund to original payment method, minus a 15% restocking fee, per item. Refund processed in 10-14 business days after inspection.\" (solostove.com shipping & returns page)"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "Trustpilot: refund still not received over a month after return delivered",
+      "detail": "Trustpilot review (Jan 2026): \"The stove was returned unopened and was back at the company by 12/29/2025 as of 1/29/2026 I still not have the refund... after speaking to customer service I was told I would have the refund within 7 days it's been over 10 days and still have not seen the refund... they are processing a lot of returns, even though the return policy states refunds will be processed 10-14 days.\" Multiple reviews echo weeks-long refund waits and PayPal/credit-card disputes.",
+      "source_url": "https://www.trustpilot.com/review/solostove.com",
+      "source_name": "Trustpilot (Solo Stove)",
+      "source_kind": "review_site",
+      "occurred_at": "2026-01-29",
+      "confidence": 0.5,
+      "evidence": [
+        "\"returned unopened and was back at the company by 12/29/2025 as of 1/29/2026 I still not have the refund\"",
+        "\"I am still waiting for a refund several weeks after returning my order. Customer service has been awful - mostly generic replies.\"",
+        "Multiple reviews describe needing PayPal/credit-card disputes to obtain refunds"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "support_friction",
+      "title": "BBB/Trustpilot: AI-chat-only support, phones unanswered, restocking fee imposed on brand error",
+      "detail": "BBB complaints describe endless hold times (\"waited over 45 min each time with no one ever answering\"), an AI chatbot that \"understands nothing\", and cancellation requests ignored until items shipped - then being told to return and pay a 15% restocking fee for the brand's unresponsiveness: \"I was also told in the email I could return it and receive a refund minus a 15% restocking fee. This is not fair as I made numerous attempts before shipping to cancel.\"",
+      "source_url": "https://www.bbb.org/us/tx/grapevine/profile/online-retailer/solo-stove-0825-1000175164/complaints?page=2",
+      "source_name": "BBB (Solo Stove)",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "\"Called customer service half a dozen times and waited over 45 min each time with no one ever answering\"",
+        "\"Their AI chat feature understands nothing and kept asking the same question over and over\"",
+        "\"I could return it and receive a refund minus a 15% restocking fee. This is not fair as I made numerous attempts before shipping to cancel the order.\""
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "stack_fit",
+      "title": "Solo Stove CX stack: migrated Zendesk->Gorgias->Gladly->Salesforce Service Cloud + Sierra AI; Shopify/Klaviyo/ShipHero",
+      "detail": "Solo Stove's Community Support Manager (Grapevine) reports sourcing and implementing CRM migrations from Zendesk to Gorgias to Gladly and, most recently, Salesforce Service Cloud \"to accommodate our needs as we have rapidly grown,\" and lists Sierra AI in her toolkit. Company tech-stack profile shows Salesforce Commerce Cloud, Shopify, Klaviyo, ShipHero, NetSuite, Looker, Segment. ClickPost-compatible stack with an actively-churning CX-tooling environment.",
+      "source_url": "https://www.linkedin.com/in/gretchen-m-32a473182",
+      "source_name": "LinkedIn (Solo Stove Community Support Manager profile)",
+      "source_kind": "social",
+      "occurred_at": "2026-07-20",
+      "confidence": 0.5,
+      "evidence": [
+        "\"Sourced and implemented the CRM migration from Zendesk to Gorgias to Gladly, and, most recently, Salesforce\" (Support Manager, Grapevine TX)",
+        "Profile skills include Zendesk, Gorgias, Gladly, Salesforce Service Cloud, Simplr and Sierra AI",
+        "Company tech-stack profile lists Salesforce Commerce Cloud, Shopify, Klaviyo, ShipHero, NetSuite, Looker, Segment"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "cx_support_role",
+      "title": "Solo Stove customer service organization staffing up in Grapevine, TX",
+      "detail": "Solo Stove's customer service org in Grapevine, TX includes Customer Service Specialists, Team Leads and a Community Support Manager. The manager role describes scaling the department from 8 US-only agents to 50+ agents across 3 countries serving 5 continents. Earlier research surfaced a posted Customer Service Specialist req (Grapevine, TX) asking for chat/email/phone/social experience with Salesforce Commerce Cloud and ShipHero.",
+      "source_url": "https://linkedin.com/in/kendal-forman-87150bb4",
+      "source_name": "LinkedIn (Solo Stove Customer Support Lead)",
+      "source_kind": "social",
+      "occurred_at": "",
+      "confidence": 0.4,
+      "evidence": [
+        "Active Customer Service Specialist / Customer Support Lead roles in Grapevine, TX (LinkedIn)",
+        "\"scaled the customer service department from 8 agents serving the US only to 50+ agents across 3 countries, serving 5 continents\"",
+        "Earlier research surfaced a posted Customer Service Specialist req (chat/email/phone/social; Salesforce Commerce Cloud + ShipHero experience)"
+      ]
+    },
+    {
+      "category": "trigger_event",
+      "signal_type": "pe_acquisition_reorg",
+      "title": "Parent Solo Brands Q1 2026: net sales -18.6%; Solo Stove segment -38.7% under cost restructuring",
+      "detail": "Solo Brands (parent of Solo Stove and Chubbies, OTCQB: SBDS) reported Q1 2026 net sales of $62.9M, down 18.6% YoY, with the Solo Stove segment down ~38.7% and Chubbies down ~14.1%. Net loss narrowed to $5.5M as the company cut marketing, payroll and consulting spend; positive Adjusted EBITDA; FY2026 guidance reaffirmed ($280-310M net sales). CEO John Larson: \"we operate Solo Brands with a leaner cost structure, stronger cash discipline, and a sharper focus on profitability.\" Cost pressure in the returns/logistics layer is a classic trigger for CX re-evaluation.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1870600/000187060026000033/solobrands-q12026er.htm",
+      "source_name": "Solo Brands Q1 2026 earnings release (SEC)",
+      "source_kind": "news_article",
+      "occurred_at": "2026-05-14",
+      "confidence": 0.8,
+      "evidence": [
+        "\"Net sales of $62.9 million decreased 18.6% from $77.3 million\" (SEC press release)",
+        "Earnings transcript: Solo Stove sales down ~38.7%, Chubbies down ~14.1% in Q1 2026",
+        "\"The first quarter reflects meaningful progress in our transformation... delivered positive Adjusted EBITDA\" - CEO John Larson"
+      ]
+    }
+  ],
+  "brand": "Solo Stove"
+}

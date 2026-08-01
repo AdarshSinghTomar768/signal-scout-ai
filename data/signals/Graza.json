@@ -1,0 +1,153 @@
+[
+  {
+    "brand": "Graza",
+    "category": "hiring",
+    "signal_type": "returns_logistics_ops_role",
+    "title": "Open '3PL Analyst' role in Brooklyn as brand scales fulfillment",
+    "detail": "Graza lists ~5 open roles on Workable (apply.workable.com/graza), including a 3PL Analyst based in Brooklyn surfaced via job-board snippet. A dedicated 3PL/operations analyst hire indicates active scaling of fulfillment and logistics coordination, a classic precursor to investing in order/returns tooling.",
+    "source_url": "https://apply.workable.com/graza/",
+    "source_name": "Graza careers (Workable ATS)",
+    "source_kind": "job_board",
+    "captured_at": "2026-08-01T16:18:30+00:00",
+    "occurred_at": "",
+    "confidence": 0.5,
+    "evidence": [
+      "3PL Analyst role open in Brooklyn (job-board snippet, based on search results)",
+      "Graza jobs hosted at apply.workable.com"
+    ],
+    "raw": {
+      "category": "hiring",
+      "signal_type": "returns_logistics_ops_role",
+      "title": "Open '3PL Analyst' role in Brooklyn as brand scales fulfillment",
+      "detail": "Graza lists ~5 open roles on Workable (apply.workable.com/graza), including a 3PL Analyst based in Brooklyn surfaced via job-board snippet. A dedicated 3PL/operations analyst hire indicates active scaling of fulfillment and logistics coordination, a classic precursor to investing in order/returns tooling.",
+      "source_url": "https://apply.workable.com/graza/",
+      "source_name": "Graza careers (Workable ATS)",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "3PL Analyst role open in Brooklyn (job-board snippet, based on search results)",
+        "Graza jobs hosted at apply.workable.com"
+      ]
+    }
+  },
+  {
+    "brand": "Graza",
+    "category": "growth",
+    "signal_type": "scale_inflection",
+    "title": "Retention-first model: >$80M run-rate, ~48% 12-month repeat purchase rate",
+    "detail": "D2C Times (Aug 1, 2026) reports Graza is 'north of $80 million' in annual revenue with a repeat purchase rate insiders call 'embarrassingly good', a CAC payback under 60 days (Q3 2025), LTV/CAC past 4.5:1 on subscribers, and subscriptions nearly tripled since 2024 retail expansion into Whole Foods and Target (~4,200 retail doors by Q1 2026). High repeat rate plus heavy post-purchase/replenishment flows (Recharge subscriptions, Attentive SMS, Klaviyo) signal growing volume of post-purchase touchpoints where returns/order-management support matters.",
+    "source_url": "https://d2c-times.com/how-graza-scaled-past-80m-by-betting-on-retention-first/",
+    "source_name": "D2C Times",
+    "source_kind": "press",
+    "captured_at": "2026-08-01T16:18:30+00:00",
+    "occurred_at": "2026-08-01",
+    "confidence": 0.6,
+    "evidence": [
+      "Graza is reporting north of $80 million in annual revenue",
+      "CAC payback threshold of under 60 days on the DTC channel (Q3 2025)",
+      "12-month repeat purchase rate above 48% (separate D2C Times piece, July 2026)"
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "scale_inflection",
+      "title": "Retention-first model: >$80M run-rate, ~48% 12-month repeat purchase rate",
+      "detail": "D2C Times (Aug 1, 2026) reports Graza is 'north of $80 million' in annual revenue with a repeat purchase rate insiders call 'embarrassingly good', a CAC payback under 60 days (Q3 2025), LTV/CAC past 4.5:1 on subscribers, and subscriptions nearly tripled since 2024 retail expansion into Whole Foods and Target (~4,200 retail doors by Q1 2026). High repeat rate plus heavy post-purchase/replenishment flows (Recharge subscriptions, Attentive SMS, Klaviyo) signal growing volume of post-purchase touchpoints where returns/order-management support matters.",
+      "source_url": "https://d2c-times.com/how-graza-scaled-past-80m-by-betting-on-retention-first/",
+      "source_name": "D2C Times",
+      "source_kind": "press",
+      "occurred_at": "2026-08-01",
+      "confidence": 0.6,
+      "evidence": [
+        "Graza is reporting north of $80 million in annual revenue",
+        "CAC payback threshold of under 60 days on the DTC channel (Q3 2025)",
+        "12-month repeat purchase rate above 48% (separate D2C Times piece, July 2026)"
+      ]
+    }
+  },
+  {
+    "brand": "Graza",
+    "category": "complaints",
+    "signal_type": "product_quality_noise",
+    "title": "Packaging criticism: plastic squeeze bottles, oxidation risk, leaky caps",
+    "detail": "Thingtesting 2026 reviews and multiple Reddit threads (r/FoodieSnark, r/Cooking) flag plastic squeeze bottles as a real complaint - reviewers caution plastic accelerates oxidation of olive oil and report occasional leaky/greasy caps and inconsistent color. HighPolyphenolOil.com critique also noted Graza's checkout defaults Subscribe & Save over one-time purchase. These are quality/trust frictions on the post-purchase experience rather than return-policy failures (no returns are offered).",
+    "source_url": "https://thingtesting.com/brands/graza/reviews",
+    "source_name": "Thingtesting",
+    "source_kind": "review_site",
+    "captured_at": "2026-08-01T16:18:30+00:00",
+    "occurred_at": "2026-06-09",
+    "confidence": 0.7,
+    "evidence": [
+      "Occasional leaky, messy caps; plastic bottles feel flimsy (Thingtesting 2026)",
+      "Every time you give the bottle a squeeze... plastic bottle sucks right back in air, accelerating oxidation (HighPolyphenolOil.com)",
+      "Subscribe & Save is selected by default over One-Time Purchase on checkout (HighPolyphenolOil.com)"
+    ],
+    "raw": {
+      "category": "complaints",
+      "signal_type": "product_quality_noise",
+      "title": "Packaging criticism: plastic squeeze bottles, oxidation risk, leaky caps",
+      "detail": "Thingtesting 2026 reviews and multiple Reddit threads (r/FoodieSnark, r/Cooking) flag plastic squeeze bottles as a real complaint - reviewers caution plastic accelerates oxidation of olive oil and report occasional leaky/greasy caps and inconsistent color. HighPolyphenolOil.com critique also noted Graza's checkout defaults Subscribe & Save over one-time purchase. These are quality/trust frictions on the post-purchase experience rather than return-policy failures (no returns are offered).",
+      "source_url": "https://thingtesting.com/brands/graza/reviews",
+      "source_name": "Thingtesting",
+      "source_kind": "review_site",
+      "occurred_at": "2026-06-09",
+      "confidence": 0.7,
+      "evidence": [
+        "Occasional leaky, messy caps; plastic bottles feel flimsy (Thingtesting 2026)",
+        "Every time you give the bottle a squeeze... plastic bottle sucks right back in air, accelerating oxidation (HighPolyphenolOil.com)",
+        "Subscribe & Save is selected by default over One-Time Purchase on checkout (HighPolyphenolOil.com)"
+      ]
+    }
+  },
+  {
+    "brand": "Graza",
+    "category": "tech_stack",
+    "signal_type": "no_returns_solution",
+    "title": "No returns accepted (perishable food); manual email support only",
+    "detail": "Graza's FAQ states it cannot accept returns because olive oil is a perishable food product; all issues are handled by emailing hello@graza.co. There is no returns portal, no return policy page (graza.co/pages/returns 404s), and no third-party returns vendor. For a brand whose ordering volumes are scaling via subscriptions and retail, the absence of any structured damage/issue-resolution workflow is a gap a returns/claims layer could fill.",
+    "source_url": "https://www.graza.co/pages/faqs",
+    "source_name": "Graza FAQ",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:30+00:00",
+    "occurred_at": "",
+    "confidence": 0.9,
+    "evidence": [
+      "Unfortunately, we are not able to accept returns whereas Graza is a perishable food product",
+      "Just shoot us a note at hello@graza.co",
+      "/pages/returns returns 404 on graza.co"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "no_returns_solution",
+      "title": "No returns accepted (perishable food); manual email support only",
+      "detail": "Graza's FAQ states it cannot accept returns because olive oil is a perishable food product; all issues are handled by emailing hello@graza.co. There is no returns portal, no return policy page (graza.co/pages/returns 404s), and no third-party returns vendor. For a brand whose ordering volumes are scaling via subscriptions and retail, the absence of any structured damage/issue-resolution workflow is a gap a returns/claims layer could fill.",
+      "source_url": "https://www.graza.co/pages/faqs",
+      "source_name": "Graza FAQ",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "Unfortunately, we are not able to accept returns whereas Graza is a perishable food product",
+        "Just shoot us a note at hello@graza.co",
+        "/pages/returns returns 404 on graza.co"
+      ]
+    }
+  },
+  {
+    "brand": "Graza",
+    "category": "growth",
+    "signal_type": "channel_expansion",
+    "title": "Slick Influence: How Graza Built a Beloved Brand Through Culture + Connection - Informa TechTarget",
+    "detail": "News headline: \u201cSlick Influence: How Graza Built a Beloved Brand Through Culture + Connection - Informa TechTarget\u201d",
+    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcnpsa3ROa1U1alBRRkMwZUtiY0dHaGhxLUI3ZXBZaWxJazI2QWcybTZnb1R1cFNULUJNaEUzaVI0eFRRSXFlR0tfX1NoSzItSXQxQnJ5M3o0TGs3S3VmNV9VamVWR3FOMjF3VGJ3Z00xSEtVZE05MGMwMTM5eUYtMk5pcHJFUGxLMzJCNFoxdmFvZW5mOXFwVW85ZkRpRFlEUm9RMGh0QzdKd0kweXlzRzMxWXo?oc=5",
+    "source_name": "Google News",
+    "source_kind": "news_rss",
+    "captured_at": "2026-08-01T16:18:31+00:00",
+    "occurred_at": "Tue, 19 Aug 2025 07:00:00 GMT",
+    "confidence": 0.4,
+    "evidence": [
+      "Slick Influence: How Graza Built a Beloved Brand Through Culture + Connection - Informa TechTarget"
+    ],
+    "raw": {}
+  }
+]

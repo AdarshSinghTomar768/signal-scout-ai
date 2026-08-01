@@ -1,0 +1,164 @@
+[
+  {
+    "brand": "Tushy",
+    "category": "tech_stack",
+    "signal_type": "uses_competitor",
+    "title": "Returns & exchanges run on Loop Returns; 10% restocking fee + store-credit-only",
+    "detail": "Tushy's self-service returns portal is tushy.loopreturns.com (Loop Returns). Policy: 30-day returns issued as digital merchandise credit only (no refunds), a 10% restocking fee plus shipping deducted from the credit, and 5-year credit validity. Loop is a direct competitor to ClickPost's returns platform; the fee-heavy policy is a target for returns-optimization messaging.",
+    "source_url": "https://tushy.loopreturns.com/",
+    "source_name": "Loop Returns portal (TUSHY)",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:38+00:00",
+    "occurred_at": "",
+    "confidence": 0.9,
+    "evidence": [
+      "A 10% restocking fee plus shipping will be deducted from your credit",
+      "All returns must be pre-authorized through our returns portal (support.hellotushy.com)"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Returns & exchanges run on Loop Returns; 10% restocking fee + store-credit-only",
+      "detail": "Tushy's self-service returns portal is tushy.loopreturns.com (Loop Returns). Policy: 30-day returns issued as digital merchandise credit only (no refunds), a 10% restocking fee plus shipping deducted from the credit, and 5-year credit validity. Loop is a direct competitor to ClickPost's returns platform; the fee-heavy policy is a target for returns-optimization messaging.",
+      "source_url": "https://tushy.loopreturns.com/",
+      "source_name": "Loop Returns portal (TUSHY)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "A 10% restocking fee plus shipping will be deducted from your credit",
+        "All returns must be pre-authorized through our returns portal (support.hellotushy.com)"
+      ]
+    }
+  },
+  {
+    "brand": "Tushy",
+    "category": "hiring",
+    "signal_type": "operations_role",
+    "title": "Operations Manager open (omnichannel ecommerce ops, Shopify/Amazon/ERP/OMS/EDI, $70-80k)",
+    "detail": "Tushy (hellotushy.com) is hiring a remote Operations Manager to own day-to-day omnichannel operations across DTC, Amazon, retail, wholesale and 3PL partners - including order routing, inventory transfers, item setup, launch readiness and operational KPIs. Requires Shopify, Amazon Seller/Vendor Central, ERP/OMS and EDI experience; posted via Breezy ATS (tushy.breezy.hr). This role sits squarely in the logistics/returns-adjacent function.",
+    "source_url": "https://www.linkedin.com/jobs/view/operations-manager-at-tushy-hellotushy-com-4425270863",
+    "source_name": "LinkedIn Jobs / Built In",
+    "source_kind": "job_board",
+    "captured_at": "2026-08-01T16:18:38+00:00",
+    "occurred_at": "2026-07-01",
+    "confidence": 0.7,
+    "evidence": [
+      "Maintain high data accuracy across core systems including Shopify, Amazon, ERP/OMS, EDI",
+      "Own and execute recurring operational workflows across DTC, Amazon, retail, wholesale, and 3PL partners",
+      "annual base salary for this poo-sition is $70,000-80,000 USD"
+    ],
+    "raw": {
+      "category": "hiring",
+      "signal_type": "operations_role",
+      "title": "Operations Manager open (omnichannel ecommerce ops, Shopify/Amazon/ERP/OMS/EDI, $70-80k)",
+      "detail": "Tushy (hellotushy.com) is hiring a remote Operations Manager to own day-to-day omnichannel operations across DTC, Amazon, retail, wholesale and 3PL partners - including order routing, inventory transfers, item setup, launch readiness and operational KPIs. Requires Shopify, Amazon Seller/Vendor Central, ERP/OMS and EDI experience; posted via Breezy ATS (tushy.breezy.hr). This role sits squarely in the logistics/returns-adjacent function.",
+      "source_url": "https://www.linkedin.com/jobs/view/operations-manager-at-tushy-hellotushy-com-4425270863",
+      "source_name": "LinkedIn Jobs / Built In",
+      "source_kind": "job_board",
+      "occurred_at": "2026-07-01",
+      "confidence": 0.7,
+      "evidence": [
+        "Maintain high data accuracy across core systems including Shopify, Amazon, ERP/OMS, EDI",
+        "Own and execute recurring operational workflows across DTC, Amazon, retail, wholesale, and 3PL partners",
+        "annual base salary for this poo-sition is $70,000-80,000 USD"
+      ]
+    }
+  },
+  {
+    "brand": "Tushy",
+    "category": "complaints",
+    "signal_type": "return_friction",
+    "title": "BBB complaints: restocking fees on unopened/never-shipped items, hard-to-reach support",
+    "detail": "BBB complaints for Tushy LLC cite being told a restocking fee applies to a $580.89 order the customer tried to cancel minutes after placing it (before any tracking number existed), a $104 Spa 3.0 return that dragged through weeks of email, and an AI-bot response telling a customer they were 'out of luck' after opening the outer box. Trustpilot UK reviewers also object to restocking fees on defective items. Snippets only; not all pages opened.",
+    "source_url": "https://www.bbb.org/us/ny/brooklyn/profile/toilet-seats/tushy-llc-0121-176509/complaints",
+    "source_name": "Better Business Bureau",
+    "source_kind": "review_site",
+    "captured_at": "2026-08-01T16:18:38+00:00",
+    "occurred_at": "",
+    "confidence": 0.6,
+    "evidence": [
+      "they are saying they will charge me a RESTOCKING FEE, even though they havent even mailed it",
+      "They also want to charge a restocking fee ... on a defective item? (Trustpilot UK)"
+    ],
+    "raw": {
+      "category": "complaints",
+      "signal_type": "return_friction",
+      "title": "BBB complaints: restocking fees on unopened/never-shipped items, hard-to-reach support",
+      "detail": "BBB complaints for Tushy LLC cite being told a restocking fee applies to a $580.89 order the customer tried to cancel minutes after placing it (before any tracking number existed), a $104 Spa 3.0 return that dragged through weeks of email, and an AI-bot response telling a customer they were 'out of luck' after opening the outer box. Trustpilot UK reviewers also object to restocking fees on defective items. Snippets only; not all pages opened.",
+      "source_url": "https://www.bbb.org/us/ny/brooklyn/profile/toilet-seats/tushy-llc-0121-176509/complaints",
+      "source_name": "Better Business Bureau",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "they are saying they will charge me a RESTOCKING FEE, even though they havent even mailed it",
+        "They also want to charge a restocking fee ... on a defective item? (Trustpilot UK)"
+      ]
+    }
+  },
+  {
+    "brand": "Tushy",
+    "category": "growth",
+    "signal_type": "scale_inflection",
+    "title": "Est. ~$14-17M DTC revenue (2025); omnichannel across Shopify, Amazon, retail marketplaces",
+    "detail": "Third-party trackers estimate hellotushy.com online sales around $14M (Grips) to $17M (ecdb) in 2025, with ~$1.08M in May 2026 monthly revenue across ~7,933 transactions. A Tie case study (Feb 2026) confirms Tushy sells across Shopify, Amazon and 'major retail marketplaces' and notes 2025 saw a revenue decline with an expected 10-20% rebound in 2026. Revenue figures are estimates, not company-disclosed.",
+    "source_url": "https://meettie.com/case-studies/how-tushy-improved-email-sms-efficiency-with-identity-based-remarketing",
+    "source_name": "Tie case study",
+    "source_kind": "web",
+    "captured_at": "2026-08-01T16:18:38+00:00",
+    "occurred_at": "2026-02-09",
+    "confidence": 0.5,
+    "evidence": [
+      "supporting direct-to-consumer sales across Shopify, Amazon, and major retail marketplaces",
+      "hellotushy.com's annual sales on its online store amounted to $14M in 2025 (Grips Intelligence)"
+    ],
+    "raw": {
+      "category": "growth",
+      "signal_type": "scale_inflection",
+      "title": "Est. ~$14-17M DTC revenue (2025); omnichannel across Shopify, Amazon, retail marketplaces",
+      "detail": "Third-party trackers estimate hellotushy.com online sales around $14M (Grips) to $17M (ecdb) in 2025, with ~$1.08M in May 2026 monthly revenue across ~7,933 transactions. A Tie case study (Feb 2026) confirms Tushy sells across Shopify, Amazon and 'major retail marketplaces' and notes 2025 saw a revenue decline with an expected 10-20% rebound in 2026. Revenue figures are estimates, not company-disclosed.",
+      "source_url": "https://meettie.com/case-studies/how-tushy-improved-email-sms-efficiency-with-identity-based-remarketing",
+      "source_name": "Tie case study",
+      "source_kind": "web",
+      "occurred_at": "2026-02-09",
+      "confidence": 0.5,
+      "evidence": [
+        "supporting direct-to-consumer sales across Shopify, Amazon, and major retail marketplaces",
+        "hellotushy.com's annual sales on its online store amounted to $14M in 2025 (Grips Intelligence)"
+      ]
+    }
+  },
+  {
+    "brand": "Tushy",
+    "category": "tech_stack",
+    "signal_type": "stack_fit",
+    "title": "Stack fit: Shopify + Gorgias support + Klaviyo; ops on Amazon/ERP/OMS/EDI",
+    "detail": "Job postings confirm Tushy runs Shopify and Amazon Seller/Vendor Central plus an ERP/OMS and EDI, uses Triple Whale and Northbeam for analytics and Klaviyo for CRM/email (growth marketing analyst posting), and hosts support on Gorgias (tushy-support-center.gorgias.help). A Shopify-first DTC stack paired with the Loop returns integration.",
+    "source_url": "https://support.hellotushy.com/en-US/can-i-make-a-return-144716",
+    "source_name": "TUSHY Support Center (Gorgias)",
+    "source_kind": "company_page",
+    "captured_at": "2026-08-01T16:18:38+00:00",
+    "occurred_at": "",
+    "confidence": 0.7,
+    "evidence": [
+      "Familiarity with CRM platforms and customer databases (e.g. Klaviyo)",
+      "Get some ass-istance at our TUSHY Support Center (gorgias.help)"
+    ],
+    "raw": {
+      "category": "tech_stack",
+      "signal_type": "stack_fit",
+      "title": "Stack fit: Shopify + Gorgias support + Klaviyo; ops on Amazon/ERP/OMS/EDI",
+      "detail": "Job postings confirm Tushy runs Shopify and Amazon Seller/Vendor Central plus an ERP/OMS and EDI, uses Triple Whale and Northbeam for analytics and Klaviyo for CRM/email (growth marketing analyst posting), and hosts support on Gorgias (tushy-support-center.gorgias.help). A Shopify-first DTC stack paired with the Loop returns integration.",
+      "source_url": "https://support.hellotushy.com/en-US/can-i-make-a-return-144716",
+      "source_name": "TUSHY Support Center (Gorgias)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "Familiarity with CRM platforms and customer databases (e.g. Klaviyo)",
+        "Get some ass-istance at our TUSHY Support Center (gorgias.help)"
+      ]
+    }
+  }
+]

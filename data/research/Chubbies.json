@@ -1,0 +1,99 @@
+{
+  "as_of": "2026-08-01",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Chubbies uses Loop Returns portal for returns",
+      "detail": "Chubbies (Solo Brands portfolio) processes returns through the Loop Returns portal at chubbies-shorts.loopreturns.com and advertises free 30-day returns with support at support@chubbies.com. Confirms a competitor returns platform (Loop) is live in the post-purchase stack.",
+      "source_url": "https://chubbies-shorts.loopreturns.com/",
+      "source_name": "Chubbies Returns Portal (Loop Returns)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "Returns portal subdomain chubbies-shorts.loopreturns.com serves the Loop Returns return flow",
+        "Chubbies returns policy advertises free returns within 30 days and lists support@chubbies.com as the contact"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "shipping_delay",
+      "title": "Trustpilot reviews: \"Shipping is ridiculously slow\"",
+      "detail": "Trustpilot rating ~2.6/5 across ~28 reviews. Recurring complaints: shipping far slower than the estimate shown at checkout, tracking never updates, packages not delivered, and a pair of swim trunks \"missed the trip\" because the item was not shipped until a day or two before the promised date.",
+      "source_url": "https://www.trustpilot.com/review/chubbiesshorts.com",
+      "source_name": "Trustpilot (Chubbies Shorts)",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "\"Shipping is ridiculously slow... wasn't even SHIPPED until a day or two before the promised date.\"",
+        "Reviews cite tracking that never updated and orders not delivered; EcomScout snapshot shows Trustpilot 2.6/5 from 28 reviews"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "support_friction",
+      "title": "Trustpilot reviews: AI/text-only support, no phone number, unresponsive email",
+      "detail": "Customers report the only support channels are text/AI chat with 24-48 hour responses and no phone number: \"their only form of customer service is text which takes 24 - 48 hours to receive a response or an automated chat\"; \"There is no phone number for customer service.\" Some report support emails going unanswered.",
+      "source_url": "https://www.trustpilot.com/review/chubbiesshorts.com",
+      "source_name": "Trustpilot (Chubbies Shorts)",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "\"their only form of customer service is text which takes 24 - 48 hours to receive a response or an automated chat\"",
+        "\"There is no phone number for customer service\"",
+        "Complaints of unanswered support emails after orders did not arrive"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "returns_logistics_ops_role",
+      "title": "Chubbies hiring Operations Manager (Fulfillment & Logistics), Grapevine TX",
+      "detail": "Chubbies posted an Operations Manager role to support the Fulfillment and logistics function (Grapevine, TX; remote from select states). Responsibilities include monitoring fulfillment/logistics KPIs, omni-channel order fulfillment, RFID implementation, inventory control, and NetSuite/Looker-based reporting.",
+      "source_url": "https://www.career.com/job/chubbies/operations-manager/j202401261012105854640",
+      "source_name": "Career.com",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "Job title: Operations Manager at Chubbies, Grapevine TX",
+        "Duties include \"Monitor fulfillment/logistics KPI's\", \"RFID implementation\", \"omni-channel order fulfillment\", inventory control policies",
+        "Experience preferred in NetSuite and Looker"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "operations_role",
+      "title": "Chubbies (Solo Brands) hiring Retail Operations & Visual Merchandising Specialist",
+      "detail": "Posted ~July 30, 2026 (listing closes 8/7/2026): Retail Operations and Visual Merchandising Specialist at Chubbies Shorts in Grapevine, TX. Supports new store openings (fixture setup, product placement), store operations, inventory flow and stockroom standards across Chubbies stores.",
+      "source_url": "https://bebee.com/us/jobs/retail-operations-and-visual-merchandising-specialist-chubbies-shorts-grapevine--lifeworq-a7315617-dbfb-4328-9230-cb95bf994f52",
+      "source_name": "BeBee",
+      "source_kind": "job_board",
+      "occurred_at": "2026-07-30",
+      "confidence": 0.6,
+      "evidence": [
+        "Listing posted 2 days ago (as of 2026-08-01), open until 8/7/2026",
+        "Role summary notes Solo Brands is made up of Solo Stove, Chubbies, ORU Kayak, and ISLE",
+        "Duties: \"Support new store openings, including fixture setup, product placement, and operational readiness\""
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "stack_fit",
+      "title": "Chubbies stack: Shopify + Klaviyo + NetSuite/Looker/Toolio",
+      "detail": "Chubbies runs on Shopify with Klaviyo email/SMS, Judge.me product reviews and Bundle apps (EcomScout detection). Back-office tech referenced in Chubbies job posts includes NetSuite ERP, Looker BI, Celigo, Orderful EDI, NuOrder and Toolio. ClickPost-compatible (Shopify/Klaviyo) with ERP-grade back office.",
+      "source_url": "https://ecomscout.com/stores/chubbiesshorts.com",
+      "source_name": "EcomScout",
+      "source_kind": "research",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "\"We detected 4 Shopify apps on Chubbies, including Klaviyo: Email Marketing & SMS, Judge.me Product Reviews, Bundle Discount and more.\"",
+        "Chubbies job postings reference NetSuite, Looker, Celigo, Orderful EDI, NuOrder and Toolio"
+      ]
+    }
+  ],
+  "brand": "Chubbies"
+}

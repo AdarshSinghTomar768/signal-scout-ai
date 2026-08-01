@@ -1,0 +1,56 @@
+{
+  "brand": "Magic Spoon",
+  "as_of": "2026-08-01",
+  "notes": "Official refund policy (magicspoon.com/policies/refund-policy): full refund on your first case (up to 4 boxes) within 6 months, refunded to the original payment method; exchanges only for defective/damaged items; contact hello@magicspoon.com. No returns portal or third-party returns vendor identified. Trustpilot complaint stats pulled from search snippet (conversation; direct page not verified). Growth: $85M Series B led by HighPost Capital (Mark Bezos) with retail debut exclusively at Target (2022-era news).",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "no_returns_solution",
+      "title": "First-case guarantee handled by email; no returns portal",
+      "detail": "Magic Spoon's refund policy: full refund on a first order (up to 4 boxes) within 6 months, refund to the original payment method, exchanges only if defective/damaged, all handled via hello@magicspoon.com. No returns portal and no third-party returns vendor detected.",
+      "source_url": "https://magicspoon.com/policies/refund-policy",
+      "source_name": "Magic Spoon refund policy",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.7,
+      "evidence": [
+        "Full refund on first case (up to 4 boxes) within 6 months",
+        "Refunds to original payment method",
+        "Exchanges only for defective/damaged items",
+        "Contact hello@magicspoon.com"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "Trustpilot 2.5/5 (38 reviews): 'the guarantee is a fraud', no-reply emails",
+      "detail": "Trustpilot reviews for magicspoon.com average ~2.5/5 across ~38 reviews (per search snippet); complaints include 'the guarantee is a fraud' and email support that doesn't reply. Points to refund-support friction on the email-only flow.",
+      "source_url": "https://www.trustpilot.com/review/magicspoon.com",
+      "source_name": "Trustpilot",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "2.5/5 average across ~38 reviews (search snippet)",
+        "'The guarantee is a fraud' complaint",
+        "No-reply-from-email complaints"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "$85M Series B led by HighPost Capital (Mark Bezos); exclusive Target retail launch",
+      "detail": "Per PE Insights: Magic Spoon closed an $85M Series B led by HighPost Capital (Mark Bezos), with celebrity investors (Shakira, Russell Westbrook, Halsey, The Chainsmokers, Nick Jonas, Amy Schumer, Odell Beckham Jr., Nas), debuting retail exclusively at Target nationwide. 2022-era news; confidence capped for snippet-only sourcing.",
+      "source_url": "https://pe-insights.com/magic-spoon-closes-series-b-round-led-by-mark-bezos-highpost-capital/",
+      "source_name": "PE Insights",
+      "source_kind": "press",
+      "occurred_at": "2022",
+      "confidence": 0.6,
+      "evidence": [
+        "$85M Series B led by HighPost Capital (Mark Bezos)",
+        "Retail debut exclusively into Target",
+        "Celebrity investors incl. Shakira, Russell Westbrook, Halsey"
+      ]
+    }
+  ]
+}

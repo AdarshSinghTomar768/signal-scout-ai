@@ -1,0 +1,102 @@
+{
+  "brand": "True Classic",
+  "as_of": "2026-08-01",
+  "notes": "No public returns page on trueclassictees.com (404); policy captured via Thereturnguide summary (2026-06-18): 30-day returns, $5.99 refund fee, free exchanges/store credit, Happy Returns Return Bar or USPS mail-in. Storefront is Shopify with Gorgias helpdesk and Corso shipping protection (search snippets). ATS unidentified (Greenhouse board guess 404); fulfillment role evidence via startup.jobs. Trustpilot/BBB complaint content pulled from search snippets (direct fetches not available).",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Returns use Happy Returns (Return Bar) + USPS drop-off",
+      "detail": "True Classic's returns run through Happy Returns' Return Bar network or USPS mail-in on a 30-day window, with a $5.99 refund fee and free exchanges/store credit. Happy Returns (UPS) is a direct competitor to ClickPost's returns platform, so this is a vendor-detection signal for a replacement/upgrade.",
+      "source_url": "https://thereturnguide.com/blogs/retail-store-returns/true-classic-return-policy",
+      "source_name": "Thereturnguide",
+      "source_kind": "web",
+      "occurred_at": "2026-06-18",
+      "confidence": 0.6,
+      "evidence": [
+        "30-day return window with $5.99 refund fee",
+        "free exchanges or store credit",
+        "Happy Returns Return Bar or USPS mail-in drop-off"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "return_friction",
+      "title": "BBB complaints: Happy Returns restocking fee and 'not eligible for return' messages",
+      "detail": "Multiple BBB complaints describe a restocking fee being charged when returning through Happy Returns, and 'not eligible for return' messages even on in-window returns. Signals refund/fee friction on the current returns workflow.",
+      "source_url": "",
+      "source_name": "Better Business Bureau (True Classic profile)",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "BBB complaints cite a restocking fee charged via Happy Returns (search snippet)",
+        "'not eligible for return' messages on in-window returns (search snippet)"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "shipping_delay",
+      "title": "Trustpilot 1-star themes: international shipping surcharge, inconsistent sizing, missing orders",
+      "detail": "True Classic's Trustpilot profile has ~1,509 reviews (4.4/5 average per snippet); filtered 1-star examples include an international (UAE) order with exorbitant shipping and quality complaints, six tees arriving with different fits, and a delayed order whose status couldn't be looked up without an order number (also on PissedConsumer).",
+      "source_url": "https://www.trustpilot.com/review/trueclassictees.com",
+      "source_name": "Trustpilot",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "~1,509 Trustpilot reviews; 4.4/5 average (search snippet)",
+        "UAE customer: exorbitant shipping, 'neither quality or great fit'",
+        "six tees with different fits in one order",
+        "delayed order; couldn't be located without an order number (PissedConsumer)"
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "stack_fit",
+      "title": "Shopify storefront with Gorgias helpdesk and Corso shipping protection",
+      "detail": "The DTC site runs on Shopify with a Gorgias customer-service helpdesk and Corso shipping protection at checkout (search snippets). No returns-platform vendor detected beyond the Happy Returns drop-off network, leaving a clear slot for a returns/claims layer upgrade.",
+      "source_url": "https://trueclassictees.com/",
+      "source_name": "True Classic storefront",
+      "source_kind": "web",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "Gorgias helpdesk detected (search snippet)",
+        "Corso shipping protection at checkout (search snippet)"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "returns_logistics_ops_role",
+      "title": "Open 'Manager, Fulfillment & Retail Operations' (Los Angeles/Calabasas, $100-130K)",
+      "detail": "True Classic is hiring a Manager, Fulfillment & Retail Operations (posted Oct 30, 2025 per startup.jobs) to own 3PL relationships across DTC, retail and international channels and run roadshow/in-store activation programs; onsite at the Calabasas office 5 days/week. Fulfillment-management hiring signals scaling order and returns volume.",
+      "source_url": "https://startup.jobs/manager-fulfillment-retail-operations-true-classic-7413094",
+      "source_name": "Startup.jobs",
+      "source_kind": "job_board",
+      "occurred_at": "2025-10-30",
+      "confidence": 0.7,
+      "evidence": [
+        "Salary band $100K-$130K",
+        "Manages 3PLs for DTC, retail and international",
+        "Onsite at Calabasas office 5 days/week"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "channel_expansion",
+      "title": "Brick-and-mortar expansion: 8 stores across 7 major U.S. cities",
+      "detail": "PRNewswire (Nov 2, 2023): True Classic expanded to 8 physical retail locations across 7 major cities (Houston, Dallas, Miami areas) after surpassing $250M in four years, per co-founder/CEO Ryan Barlett. An omnichannel store network plus Return Bar drop-offs raises cross-channel returns complexity.",
+      "source_url": "https://www.prnewswire.com/news-releases/true-classic-expands-physical-retail-footprint-to-touch-all-regions-of-the-us-with-new-brick--mortar-locations-301975119.html",
+      "source_name": "PRNewswire",
+      "source_kind": "press",
+      "occurred_at": "2023-11-02",
+      "confidence": 0.8,
+      "evidence": [
+        "8 brick-and-mortar locations across 7 major cities",
+        "Surpassed $250 million in sales in four years",
+        "Co-founder and CEO Ryan Barlett quoted"
+      ]
+    }
+  ]
+}

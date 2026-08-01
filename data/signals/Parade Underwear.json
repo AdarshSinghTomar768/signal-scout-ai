@@ -1,0 +1,96 @@
+[
+  {
+    "brand": "Parade Underwear",
+    "category": "trigger_event",
+    "signal_type": "pe_acquisition_reorg",
+    "title": "Acquired by Ariela & Associates (Aug 2023); founder Cami T\u00e9llez forced out",
+    "detail": "Parade, valued at ~$200M in Aug 2022, was sold to intimates manufacturer Ariela & Associates International on Aug 15, 2023. Founder/CEO Cami T\u00e9llez told staff via Slack that AAI decided she was 'no longer a part of the deal' because they didn't feel she was 'essential to continuing the mission of Parade.' Remaining staff were told to expect offers to join AAI within 72 hours. A classic distressed-sale reorg; the brand continued under a manufacturing owner.",
+    "source_url": "https://www.cnbc.com/2023/08/15/parade-to-be-bought-by-fruit-of-the-loom-licensee-ariela.html",
+    "source_name": "CNBC",
+    "source_kind": "press",
+    "captured_at": "2026-08-01T16:18:40+00:00",
+    "occurred_at": "2023-08-15",
+    "confidence": 0.9,
+    "evidence": [
+      "Parade was last valued at $200 million in August 2022",
+      "AAI had decided T\u00e9llez is 'no longer a part of the deal' (Slack message obtained by Business Insider)"
+    ],
+    "raw": {
+      "category": "trigger_event",
+      "signal_type": "pe_acquisition_reorg",
+      "title": "Acquired by Ariela & Associates (Aug 2023); founder Cami T\u00e9llez forced out",
+      "detail": "Parade, valued at ~$200M in Aug 2022, was sold to intimates manufacturer Ariela & Associates International on Aug 15, 2023. Founder/CEO Cami T\u00e9llez told staff via Slack that AAI decided she was 'no longer a part of the deal' because they didn't feel she was 'essential to continuing the mission of Parade.' Remaining staff were told to expect offers to join AAI within 72 hours. A classic distressed-sale reorg; the brand continued under a manufacturing owner.",
+      "source_url": "https://www.cnbc.com/2023/08/15/parade-to-be-bought-by-fruit-of-the-loom-licensee-ariela.html",
+      "source_name": "CNBC",
+      "source_kind": "press",
+      "occurred_at": "2023-08-15",
+      "confidence": 0.9,
+      "evidence": [
+        "Parade was last valued at $200 million in August 2022",
+        "AAI had decided T\u00e9llez is 'no longer a part of the deal' (Slack message obtained by Business Insider)"
+      ]
+    }
+  },
+  {
+    "brand": "Parade Underwear",
+    "category": "complaints",
+    "signal_type": "product_quality_noise",
+    "title": "Post-acquisition quality complaints: 'quality had decreased and designs had become too mainstream'",
+    "detail": "Reporting on the Oct 2025 closure (The Cut) notes that soon after the Fruit of the Loom/Ariela acquisition in 2023, customers began complaining Parade's quality had decreased. Business Insider also covered internal dysfunction pre-acquisition. These are qualitative press descriptions rather than first-person reviews, so confidence is capped at 0.5.",
+    "source_url": "https://www.thecut.com/article/parade-underwear-is-closing.html",
+    "source_name": "The Cut",
+    "source_kind": "press",
+    "captured_at": "2026-08-01T16:18:40+00:00",
+    "occurred_at": "2025-10-28",
+    "confidence": 0.5,
+    "evidence": [
+      "many people started complaining that Parade's quality had decreased and its designs had become too mainstream"
+    ],
+    "raw": {
+      "category": "complaints",
+      "signal_type": "product_quality_noise",
+      "title": "Post-acquisition quality complaints: 'quality had decreased and designs had become too mainstream'",
+      "detail": "Reporting on the Oct 2025 closure (The Cut) notes that soon after the Fruit of the Loom/Ariela acquisition in 2023, customers began complaining Parade's quality had decreased. Business Insider also covered internal dysfunction pre-acquisition. These are qualitative press descriptions rather than first-person reviews, so confidence is capped at 0.5.",
+      "source_url": "https://www.thecut.com/article/parade-underwear-is-closing.html",
+      "source_name": "The Cut",
+      "source_kind": "press",
+      "occurred_at": "2025-10-28",
+      "confidence": 0.5,
+      "evidence": [
+        "many people started complaining that Parade's quality had decreased and its designs had become too mainstream"
+      ]
+    }
+  },
+  {
+    "brand": "Parade Underwear",
+    "category": "trigger_event",
+    "signal_type": "pe_acquisition_reorg",
+    "title": "Brand shuttered Oct 28, 2025 after six years",
+    "detail": "Parade announced its closure via an Instagram post on Oct 25, 2025 and its entire online store was replaced by a holding page on Oct 28, 2025. Business of Fashion reported the DTC intimates brand would close after six years, ending the Ariela-era relaunch. No operational returns/CX program remains for the brand.",
+    "source_url": "https://www.businessoffashion.com/news/direct-to-consumer/intimates-brand-parade-to-shutter-after-6-years/",
+    "source_name": "Business of Fashion",
+    "source_kind": "press",
+    "captured_at": "2026-08-01T16:18:40+00:00",
+    "occurred_at": "2025-10-28",
+    "confidence": 0.8,
+    "evidence": [
+      "The Gen-Z favourite known for its undergarments and inclusive marketing will close on Oct. 28",
+      "By October 28, Parade's entire online store was replaced by a holding page (Marie Claire)"
+    ],
+    "raw": {
+      "category": "trigger_event",
+      "signal_type": "pe_acquisition_reorg",
+      "title": "Brand shuttered Oct 28, 2025 after six years",
+      "detail": "Parade announced its closure via an Instagram post on Oct 25, 2025 and its entire online store was replaced by a holding page on Oct 28, 2025. Business of Fashion reported the DTC intimates brand would close after six years, ending the Ariela-era relaunch. No operational returns/CX program remains for the brand.",
+      "source_url": "https://www.businessoffashion.com/news/direct-to-consumer/intimates-brand-parade-to-shutter-after-6-years/",
+      "source_name": "Business of Fashion",
+      "source_kind": "press",
+      "occurred_at": "2025-10-28",
+      "confidence": 0.8,
+      "evidence": [
+        "The Gen-Z favourite known for its undergarments and inclusive marketing will close on Oct. 28",
+        "By October 28, Parade's entire online store was replaced by a holding page (Marie Claire)"
+      ]
+    }
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "brand": "Liquid Death",
+  "as_of": "2026-08-01",
+  "notes": "No returns portal: liquiddeath.com/pages/returns returns 404; order issues are handled manually via email (info@liquiddeath.com) with a manual lost/damaged form (search snippet/conversation). Caution: impostor domains exist (liquiddeath.aoventhis.shop, liquiddeathsolutions.com - 'Liquid Death Solutions' is a separate company) and were excluded. Careers run on Greenhouse (job-boards.greenhouse.io/liquiddeath); only a Creative Operations Manager (contract) and a Field Sales Rep role were visible. Financials from Sacra profile.",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "no_returns_solution",
+      "title": "No returns portal; email-based replacement + manual lost/damaged form",
+      "detail": "liquiddeath.com/pages/returns returns 404 and the brand has no third-party returns portal; order/damage issues are resolved by emailing info@liquiddeath.com or via a manual lost/damaged form (search snippet). For a beverage subscription/DTC seller this is an unstructured post-purchase workflow a returns/claims layer could digitize.",
+      "source_url": "https://liquiddeath.com/pages/returns",
+      "source_name": "Liquid Death returns page",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "/pages/returns returns 404",
+        "Contact via info@liquiddeath.com (search snippet)",
+        "Manual lost/damaged form (search snippet)"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "scale_inflection",
+      "title": "2024 revenue $333M (+27% YoY); ~$340M projected 2025 with profitability target",
+      "detail": "Sacra profile: $333M revenue in 2024 (+27% YoY), $1.40B valuation, $341.92M total funding; 2025 revenue projected near $340M with EBITDA profitability targeted and gross margins above 40%.",
+      "source_url": "https://sacra.com/c/liquid-death/",
+      "source_name": "Sacra",
+      "source_kind": "web",
+      "occurred_at": "2024",
+      "confidence": 0.6,
+      "evidence": [
+        "$333M revenue 2024 (+27% YoY)",
+        "Valuation $1.40B; $341.92M total funding",
+        "2025 projection ~$340M; EBITDA profitability target",
+        "Gross margins >40% (2025)"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "scale_inflection",
+      "title": "Rapid scaling: $45M (2021) -> $110M (2022) -> $263M (2023) -> $333M (2024)",
+      "detail": "Sacra revenue trajectory: $45M (2021) to $110M (2022, +144%) to $263M (2023, +139%) to $333M (2024, +27%). Aggressive scaling of a beverage DTC/subscription business grows post-purchase and order-management volume.",
+      "source_url": "https://sacra.com/c/liquid-death/",
+      "source_name": "Sacra",
+      "source_kind": "web",
+      "occurred_at": "2024",
+      "confidence": 0.6,
+      "evidence": [
+        "$45M (2021) -> $110M (2022) -> $263M (2023) -> $333M (2024)"
+      ]
+    }
+  ]
+}

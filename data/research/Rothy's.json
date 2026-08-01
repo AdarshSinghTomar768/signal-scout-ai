@@ -1,0 +1,84 @@
+{
+  "as_of": "2026-08-01",
+  "signals": [
+    {
+      "category": "trigger_event",
+      "signal_type": "new_tech_exec",
+      "title": "Rothy's starts 2026 with new CEO (Jan 1) and its first-ever CTO (Mark Towfiq)",
+      "detail": "Dayna Quanbeck (President & CFO) stepped into the CEO role on January 1, 2026, succeeding Jenny Ming; Rothy's simultaneously welcomed its first chief technology officer, Mark Towfiq (ex-Est\u00e9e Lauder and PepsiCo). New executives typically re-evaluate the vendor/post-purchase stack in their first 6-12 months.",
+      "source_url": "https://www.businessoffashion.com/articles/direct-to-consumer/rothys-announces-executive-shakeup/",
+      "source_name": "The Business of Fashion",
+      "source_kind": "news_article",
+      "occurred_at": "2025-12-12",
+      "confidence": 0.8,
+      "evidence": [
+        "BoF: \"Rothy's will have a new CEO and welcome its first chief technology officer in January 2026.\"",
+        "Rothy's LinkedIn (Jan 20, 2026): \"excited to welcome Mark Towfiq as Chief Technology Officer at Rothy's\"",
+        "Quanbeck LinkedIn: CEO role began Jan 2026"
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Rothy's returns run on Happy Returns; $7.99 fee on mail-in refunds",
+      "detail": "Rothy's returns policy: 30-day window, no fee for mail-in exchanges or for returns made at Happy Returns locations or Rothy's retail stores; a $7.99 fee is charged for mail-in refunds only. \"By processing your return via Happy Returns, you agree that Happy Returns will use your information in accordance with their privacy policy.\" Return portal redirects unreturnable items to a Poshmark resell listing.",
+      "source_url": "https://rothys.com/pages/returns",
+      "source_name": "Rothy's Returns & Exchanges policy",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "\"$7.99 fee will be charged for mail-in refunds only\" and \"processing your return via Happy Returns\" from rothys.com/pages/returns",
+        "Return portal: \"Click the Poshmark button to start a resell\" for items outside return eligibility"
+      ]
+    },
+    {
+      "category": "hiring",
+      "signal_type": "operations_role",
+      "title": "Rothy's hiring Inventory Strategy Planner (SF, hybrid) - Toolio super-user",
+      "detail": "Rothy's posted an Inventory Strategy Planner role (San Francisco, hybrid, $82k-$99k) that serves as the internal super-user for Toolio, its buy-planning tool, partnering with Planning & Allocation and owning system/process rollout and training. Hiring in the inventory/planning function signals scaling operations.",
+      "source_url": "https://hiringcafe.com/job/inventory-strategy-planner-rothys-san-francisco-california-6l8e41ecd4petlb9",
+      "source_name": "HiringCafe",
+      "source_kind": "job_board",
+      "occurred_at": "",
+      "confidence": 0.6,
+      "evidence": [
+        "Role: \"The Inventory Strategy Planner serves as the internal super user for Toolio, our buy planning tool\"",
+        "Location: San Francisco, CA (hybrid: in office Tue-Thu); pay $82,000-$99,000"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "refund_issue",
+      "title": "Rothy's reviews: return/refund handling complaints (partial refunds, return-policy refusals)",
+      "detail": "Trustpilot complaints about refund and return handling: a $20 referral perk only partially applied after a return, returns not processed for items not tied to the submitted return code (\"they made a one time exception\"), and a $350 handbag denied because the tag was removed (one-time exception finally granted). Sizing inconsistency makes returns frequent.",
+      "source_url": "https://ie.trustpilot.com/review/rothys.com?page=7",
+      "source_name": "Trustpilot (Rothy's)",
+      "source_kind": "review_site",
+      "occurred_at": "",
+      "confidence": 0.5,
+      "evidence": [
+        "\"they only applied half of the referral perk ($10)... Rothy's only processed the return for the pair associated with the return code\"",
+        "\"Beware of Rothy's return policy... denied the return because the tag had been removed\" (one-time exception later granted)",
+        "Multiple reviews cite inconsistent sizing driving returns"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "scale_inflection",
+      "title": "Rothy's posts best year on record: +17% to $211M in 2024, positive EBITDA",
+      "detail": "Under CEO Jenny Ming, Rothy's grew sales 17% to $211M in 2024 (best volume year since 2016 launch), comparable-store sales +20%, full-year positive EBITDA with margins above 10%. ~70% of sales now online with the rest from stores (26) and wholesale (Anthropologie, Bloomingdale's, Amazon, Nordstrom); 8-10 more stores planned.",
+      "source_url": "https://www.cnbc.com/2025/02/25/rothys-posts-best-year-on-record-after-wholesale-expansion.html",
+      "source_name": "CNBC",
+      "source_kind": "news_article",
+      "occurred_at": "2025-02-25",
+      "confidence": 0.8,
+      "evidence": [
+        "\"the company grew sales 17% to $211 million last year, its best volume year since it launched nearly a decade ago\"",
+        "\"Comparable sales at its stores grew 20% and it posted positive EBITDA for the full year, with margins above 10%.\"",
+        "\"26 stores Rothy's has are small and all are profitable and the company plans to open another eight to 10 doors this year\""
+      ]
+    }
+  ],
+  "brand": "Rothy's"
+}

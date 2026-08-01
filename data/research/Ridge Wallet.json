@@ -1,0 +1,86 @@
+{
+  "brand": "Ridge Wallet",
+  "as_of": "2026-08-01",
+  "notes": "Shopify storefront (ridge.com). Returns portal runs on AfterShip Returns Center at ridgewallet.returnscenter.com (uses files.am-usercontent.com assets). Legacy Loop Returns portal (ridgewallet.loopreturns.com / loopreturns.com inline asset) is now disabled; a Loop published case study 'How The Ridge Increased CSAT and Reduced CX Tickets With Loop Order Tracking' confirms prior Loop usage. ridge.com/pages/returns-exchanges returns HTTP 403 to direct fetches; policy text captured via search snippets (99-day return window, free USPS label). Trustpilot has ~1,410 reviews for ridgewallet.com (mixed: praise for lifetime-warranty handling, complaints about slow CS). GetLatka estimates ~$31.1M revenue / ~283 employees; CEO Sean Frank claimed $100M+ revenue milestone and 'a couple hundred million' run-rate for 2025 in a Shopify Masters podcast - figures are rough/founder-reported.",
+  "signals": [
+    {
+      "category": "tech_stack",
+      "signal_type": "uses_competitor",
+      "title": "Returns & exchanges run on AfterShip Returns Center (ridgewallet.returnscenter.com)",
+      "detail": "Ridge's return portal is hosted by AfterShip Returns Center at ridgewallet.returnscenter.com, with /return-status pages and assets served from files.am-usercontent.com (AfterShip's CDN). The brand's returns page references this portal for exchanges within its 99-day window. AfterShip Returns is a direct competitor to ClickPost's returns platform.",
+      "source_url": "https://ridgewallet.returnscenter.com/",
+      "source_name": "AfterShip Returns Center (Ridge portal)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.9,
+      "evidence": [
+        "returns portal at ridgewallet.returnscenter.com",
+        "assets served from files.am-usercontent.com (AfterShip asset CDN)",
+        "portal contains Return Status page"
+      ]
+    },
+    {
+      "category": "tech_stack",
+      "signal_type": "vendor_migration",
+      "title": "Legacy Loop Returns portal disabled; proof of prior Loop usage via published case study",
+      "detail": "Ridge previously used Loop Returns: its old portal (ridgewallet.loopreturns.com) is disabled, and Loop has published a case study 'How The Ridge Increased CSAT and Reduced CX Tickets With Loop Order Tracking'. The brand has since consolidated on AfterShip's returns stack, showing recent returns-infrastructure churn at a brand large enough to warrant dedicated tracking/returns tooling.",
+      "source_url": "https://ridgewallet.loopreturns.com/",
+      "source_name": "Loop Returns (legacy Ridge portal)",
+      "source_kind": "company_page",
+      "occurred_at": "",
+      "confidence": 0.8,
+      "evidence": [
+        "legacy Loop portal page shows disabled state",
+        "Loop case study: 'How The Ridge Increased CSAT and Reduced CX Tickets With Loop Order Tracking' (casestudies.com)"
+      ]
+    },
+    {
+      "category": "complaints",
+      "signal_type": "support_friction",
+      "title": "Warranty/CS friction: no working phone line, slow warranty claims, replacement-screw requests ignored",
+      "detail": "PissedConsumer (the-ridge-wallet.pissedconsumer.com) shows recurring complaints: warranty claim filed and no contact within promised 7 business days, phone numbers disconnected or out of service, and multiple reports of screws falling out of wallets with the claim process taking an hour via an automated form. Trustpilot reviews mix praise for lifetime-warranty replacements with complaints that CS only responds weekly. The friction concentrates on warranty/parts/replacement resolution - exactly the post-purchase workflow a returns platform automates.",
+      "source_url": "https://the-ridge-wallet.pissedconsumer.com/review.html",
+      "source_name": "PissedConsumer",
+      "source_kind": "review_site",
+      "occurred_at": "2026-06-08",
+      "confidence": 0.7,
+      "evidence": [
+        "Warranty claim filed 10+ days ago; promised contact in 7 business days, no contact; numbers are disconnected",
+        "The wallet's screws fell out... site has no contact or warranty claim option",
+        "took an hour filling out forms to take a claim twice (automation complaint)"
+      ]
+    },
+    {
+      "category": "trigger_event",
+      "signal_type": "policy_change",
+      "title": "New 'Built for Life Warranty' launched Oct 14, 2025; processing fees on replacements",
+      "detail": "On Oct 14, 2025 Ridge rolled out the 'Built for Life Warranty' covering loss, theft and accidental damage with lifetime replacement parts, but with processing fees required for all full replacements. The policy page also explicitly reserves the right to deny claims and added a 'Warranty Policy 2.0' page - a material change to the post-purchase/warranty experience that generates new claim volume and support load.",
+      "source_url": "https://ridge.com/pages/warranty-policy",
+      "source_name": "Ridge warranty policy",
+      "source_kind": "company_page",
+      "occurred_at": "2025-10-14",
+      "confidence": 0.9,
+      "evidence": [
+        "Each Ridge Wallet... purchased on or after October 14th, 2025... is covered by the Ridge Built for Life Warranty",
+        "Processing fees are required for all full replacements",
+        "Ridge reserves the right to deny any Built for Life Warranty claim"
+      ]
+    },
+    {
+      "category": "growth",
+      "signal_type": "scale_inflection",
+      "title": "$100M+ revenue milestone; expansion beyond wallets into luggage, tech, rings",
+      "detail": "CEO Sean Frank told Shopify Masters (Nov 2025) Ridge passed $100M in revenue and expects 'a couple hundred million this year,' with wallets now less than half of revenue after expanding into luggage, phone cases and rings; MKBHD (Marques Brownlee) joined as equity investor/board member/chief creative partner in Feb 2024. Ridge.com drove ~$114.5M in online GMV in 2025 per Grips Intelligence (est., up 20-50% YoY). Multi-category expansion raises returns/warranty volume and complexity across SKUs.",
+      "source_url": "https://www.youtube.com/watch?v=tPkhqAc-XgI&vl=en",
+      "source_name": "Shopify Masters (Ridge CEO Sean Frank)",
+      "source_kind": "press",
+      "occurred_at": "2025-11-01",
+      "confidence": 0.6,
+      "evidence": [
+        "the team broke the $100 million revenue mark",
+        "We'll do a couple hundred million this year in revenue",
+        "wallets were like less than half of all revenue now"
+      ]
+    }
+  ]
+}
